@@ -1,0 +1,41 @@
+interviewer_id,interviewer_name,assigned_district,state,experience_months,supervisor_id,submitted,valid,needs_review,rejected,median_duration_min,short_interview_rate,straightlining_rate,gps_mismatch_rate,odd_hour_rate,duplicate_rate,max_interviews_one_day,avg_dq_score,valid_rate,rejection_rate,risk_score,risk_level,recommended_action
+INT07,Arjun Joshi,Thane,Maharashtra,5,SUP01,243,0,223,20,4.2,58.8,59.7,0.0,0.0,0.8,43,62.7,0.0,8.2,33.7,High,"Stop fieldwork, audit 100% of interviews, supervisor visit"
+INT18,Meena Kumar,Patna,Bihar,7,SUP03,178,65,99,14,14.8,0.0,2.8,37.1,29.8,1.7,11,85.0,36.5,7.9,12.9,High,"Stop fieldwork, audit 100% of interviews, supervisor visit"
+INT29,Vivek Das,Udaipur,Rajasthan,27,SUP04,153,89,27,37,14.4,0.0,2.6,1.3,0.0,11.8,9,84.6,58.2,24.2,6.8,Medium,Back-check 20% of interviews + refresher training
+INT33,Harsh Patil,Kolkata,West Bengal,6,SUP05,160,109,37,14,12.8,15.6,2.5,0.0,0.0,1.2,11,92.6,68.1,8.8,6.6,Medium,Back-check 20% of interviews + refresher training
+INT08,Kavita Kumar,Thane,Maharashtra,34,SUP01,105,86,3,16,14.5,0.0,1.0,0.0,0.0,3.8,9,93.0,81.9,15.2,4.0,Low,Routine 5% back-check
+INT03,Rahul Patil,Nagpur,Maharashtra,32,SUP01,146,115,14,17,13.4,0.0,5.5,0.0,0.0,2.7,11,93.7,78.8,11.6,4.0,Low,Routine 5% back-check
+INT31,Tarun Ghosh,Kota,Rajasthan,22,SUP04,183,144,17,22,14.0,0.0,2.7,0.0,0.0,4.4,12,93.6,78.7,12.0,3.6,Low,Routine 5% back-check
+INT15,Sanjay Verma,Kanpur Nagar,Uttar Pradesh,35,SUP02,155,128,9,18,14.0,0.0,3.2,0.0,0.0,1.3,12,94.1,82.6,11.6,3.5,Low,Routine 5% back-check
+INT36,Asha Yadav,Bardhaman,West Bengal,4,SUP05,142,111,15,16,13.6,0.0,2.8,0.0,0.0,2.8,10,93.6,78.2,11.3,3.4,Low,Routine 5% back-check
+INT14,Divya Mishra,Agra,Uttar Pradesh,37,SUP02,162,135,9,18,13.5,0.0,2.5,0.0,0.0,3.1,13,94.4,83.3,11.1,3.3,Low,Routine 5% back-check
+INT38,Payal Kumar,Darjeeling,West Bengal,40,SUP05,76,64,4,8,13.6,0.0,2.6,0.0,0.0,2.6,7,95.0,84.2,10.5,3.2,Low,Routine 5% back-check
+INT23,Karan Patil,Bhagalpur,Bihar,10,SUP03,131,108,8,15,13.3,0.0,1.5,0.0,0.0,4.6,10,94.1,82.4,11.5,3.2,Low,Routine 5% back-check
+INT37,Sumit Joshi,Darjeeling,West Bengal,41,SUP05,62,53,4,5,15.6,0.0,4.8,0.0,0.0,1.6,8,95.8,85.5,8.1,3.0,Low,Routine 5% back-check
+INT09,Ravi Das,Lucknow,Uttar Pradesh,11,SUP02,148,122,12,14,14.2,0.0,3.4,0.0,0.0,2.0,13,94.7,82.4,9.5,3.0,Low,Routine 5% back-check
+INT30,Rekha Sharma,Udaipur,Rajasthan,22,SUP04,162,133,13,16,13.8,0.0,2.5,0.0,0.0,2.5,11,94.8,82.1,9.9,3.0,Low,Routine 5% back-check
+INT12,Priya Singh,Varanasi,Uttar Pradesh,46,SUP02,184,150,16,18,13.4,0.0,1.6,0.0,0.0,2.2,12,94.3,81.5,9.8,2.8,Low,Routine 5% back-check
+INT11,Suresh Ghosh,Varanasi,Uttar Pradesh,26,SUP02,150,122,13,15,14.0,0.0,1.3,0.0,0.0,2.0,10,94.7,81.3,10.0,2.8,Low,Routine 5% back-check
+INT22,Nisha Singh,Muzaffarpur,Bihar,19,SUP03,181,146,16,19,14.0,0.0,1.1,0.0,0.0,3.3,11,94.0,80.7,10.5,2.8,Low,Routine 5% back-check
+INT27,Gopal Joshi,Jodhpur,Rajasthan,20,SUP04,112,96,7,9,14.8,0.0,3.6,0.0,0.0,2.7,9,95.7,85.7,8.0,2.7,Low,Routine 5% back-check
+INT25,Imran Verma,Jaipur,Rajasthan,37,SUP04,158,138,6,14,14.4,0.0,2.5,0.0,0.0,2.5,11,95.7,87.3,8.9,2.7,Low,Routine 5% back-check
+INT02,Sneha Singh,Pune,Maharashtra,37,SUP01,169,135,21,13,14.7,0.0,3.6,0.0,0.0,1.2,12,94.9,79.9,7.7,2.6,Low,Routine 5% back-check
+INT40,Shalini Sharma,Murshidabad,West Bengal,31,SUP05,93,76,8,9,13.8,0.0,1.1,0.0,0.0,2.2,6,94.2,81.7,9.7,2.6,Low,Routine 5% back-check
+INT24,Swati Mishra,Bhagalpur,Bihar,44,SUP03,134,116,6,12,13.0,0.0,1.5,0.0,0.0,3.0,10,95.6,86.6,9.0,2.5,Low,Routine 5% back-check
+INT06,Neha Yadav,Nashik,Maharashtra,41,SUP01,168,145,10,13,14.8,0.0,1.8,0.0,0.0,1.2,12,95.5,86.3,7.7,2.3,Low,Routine 5% back-check
+INT21,Rohit Ghosh,Muzaffarpur,Bihar,25,SUP03,171,145,14,12,13.9,0.0,2.9,0.0,0.0,2.9,13,96.0,84.8,7.0,2.3,Low,Routine 5% back-check
+INT13,Manoj Patil,Agra,Uttar Pradesh,35,SUP02,155,132,11,12,14.0,0.0,1.9,0.0,0.0,1.9,12,95.8,85.2,7.7,2.3,Low,Routine 5% back-check
+INT04,Pooja Mishra,Nagpur,Maharashtra,22,SUP01,168,135,20,13,13.6,0.0,1.8,0.0,0.0,3.0,11,94.4,80.4,7.7,2.3,Low,Routine 5% back-check
+INT26,Farah Yadav,Jaipur,Rajasthan,31,SUP04,181,153,13,15,14.3,0.0,1.1,0.0,0.0,2.2,13,95.3,84.5,8.3,2.3,Low,Routine 5% back-check
+INT32,Komal Singh,Kota,Rajasthan,12,SUP04,179,152,12,15,14.3,0.0,0.6,0.0,0.0,1.7,12,95.2,84.9,8.4,2.2,Low,Routine 5% back-check
+INT05,Vikas Verma,Nashik,Maharashtra,21,SUP01,168,139,16,13,15.0,0.0,1.2,0.0,0.0,1.2,10,95.3,82.7,7.7,2.2,Low,Routine 5% back-check
+INT10,Anjali Sharma,Lucknow,Uttar Pradesh,6,SUP02,180,153,15,12,14.0,0.0,2.8,0.0,0.0,1.7,14,95.9,85.0,6.7,2.2,Low,Routine 5% back-check
+INT16,Ritu Yadav,Kanpur Nagar,Uttar Pradesh,38,SUP02,174,148,14,12,13.4,0.0,2.3,0.0,0.0,1.7,12,96.0,85.1,6.9,2.2,Low,Routine 5% back-check
+INT19,Ajay Das,Gaya,Bihar,40,SUP03,97,78,12,7,13.5,0.0,2.1,0.0,0.0,0.0,7,95.3,80.4,7.2,2.2,Low,Routine 5% back-check
+INT28,Lata Kumar,Jodhpur,Rajasthan,39,SUP04,111,92,10,9,14.5,0.0,0.9,0.0,0.0,3.6,8,95.3,82.9,8.1,2.2,Low,Routine 5% back-check
+INT39,Anil Das,Murshidabad,West Bengal,14,SUP05,74,65,4,5,14.0,0.0,1.4,0.0,0.0,0.0,6,96.5,87.8,6.8,2.0,Low,Routine 5% back-check
+INT34,Jyoti Mishra,Kolkata,West Bengal,27,SUP05,132,114,10,8,14.4,0.0,2.3,0.0,0.0,0.0,10,96.0,86.4,6.1,2.0,Low,Routine 5% back-check
+INT17,Deepak Joshi,Patna,Bihar,25,SUP03,179,151,16,12,13.8,0.0,1.1,0.0,0.0,0.6,12,95.8,84.4,6.7,1.9,Low,Routine 5% back-check
+INT20,Sunita Sharma,Gaya,Bihar,22,SUP03,89,78,6,5,12.8,0.0,2.2,0.0,0.0,0.0,7,96.7,87.6,5.6,1.9,Low,Routine 5% back-check
+INT35,Nitin Verma,Bardhaman,West Bengal,42,SUP05,153,128,15,10,14.6,0.0,1.3,0.0,0.0,0.0,11,95.7,83.7,6.5,1.9,Low,Routine 5% back-check
+INT01,Amit Ghosh,Pune,Maharashtra,6,SUP01,171,150,13,8,13.5,0.0,2.3,0.0,0.0,0.6,11,96.9,87.7,4.7,1.6,Low,Routine 5% back-check

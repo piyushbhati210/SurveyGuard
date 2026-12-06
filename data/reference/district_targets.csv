@@ -1,0 +1,21 @@
+district,state,latitude,longitude,urban_share_target,completes_target
+Pune,Maharashtra,18.52,73.86,0.65,300
+Nagpur,Maharashtra,21.15,79.09,0.55,300
+Nashik,Maharashtra,20.0,73.79,0.45,300
+Thane,Maharashtra,19.22,72.98,0.7,300
+Lucknow,Uttar Pradesh,26.85,80.95,0.6,300
+Varanasi,Uttar Pradesh,25.32,82.97,0.45,300
+Agra,Uttar Pradesh,27.18,78.01,0.45,300
+Kanpur Nagar,Uttar Pradesh,26.45,80.33,0.6,300
+Patna,Bihar,25.59,85.14,0.5,300
+Gaya,Bihar,24.79,85.0,0.2,300
+Muzaffarpur,Bihar,26.12,85.39,0.2,300
+Bhagalpur,Bihar,25.24,86.98,0.25,300
+Jaipur,Rajasthan,26.91,75.79,0.55,300
+Jodhpur,Rajasthan,26.24,73.02,0.4,300
+Udaipur,Rajasthan,24.58,73.71,0.3,300
+Kota,Rajasthan,25.21,75.86,0.45,300
+Kolkata,West Bengal,22.57,88.36,0.95,300
+Bardhaman,West Bengal,23.23,87.86,0.35,300
+Darjeeling,West Bengal,27.04,88.26,0.35,300
+Murshidabad,West Bengal,24.18,88.27,0.2,300

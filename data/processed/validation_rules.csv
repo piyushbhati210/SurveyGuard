@@ -1,0 +1,17 @@
+rule_id,dimension,severity,description,records_flagged,pct_of_records
+R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction),115,1.94
+R02,Completeness,Warning,Demographic field missing (age / gender / education),270,4.55
+R03,Validity,Critical,Rating outside the 1-5 scale,101,1.7
+R04,Validity,Critical,Age outside 18-99,37,0.62
+R05,Validity,Warning,Invalid Indian mobile number,120,2.02
+R06,Uniqueness,Critical,Exact duplicate submission (re-upload),103,1.73
+R07,Uniqueness,Critical,Same response ID reused with different answers,29,0.49
+R08,Consistency,Critical,Consent not given - cannot be used,162,2.73
+R09,Consistency,Warning,District not recognised after standardisation,16,0.27
+R10,Timeliness,Critical,Interview date outside survey period / in future,16,0.27
+R11,Integrity,Warning,Interview shorter than 5 min (rushed),168,2.83
+R12,Integrity,Warning,Interview longer than 60 min,23,0.39
+R13,Integrity,Warning,Straight-lining: same answer for every rating question,270,4.55
+R14,Integrity,Warning,GPS more than 30 km from assigned district,68,1.15
+R15,Integrity,Warning,Interview outside 8:00-21:00,53,0.89
+R16,Integrity,Warning,Interviewer did > 20 interviews that day,242,4.08

@@ -1,0 +1,3 @@
+dataset,records,avg_overall_satisfaction,pct_satisfied_4_5,pct_impossible_values
+Raw data (as received),5873,3.167,36.3,0.29
+Analysis-ready (Valid only),4599,3.103,34.6,0.0

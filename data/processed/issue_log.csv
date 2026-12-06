@@ -1,0 +1,1794 @@
+row_no,response_id,interviewer_id,district,interview_date,rule_id,dimension,severity,rule_description
+13,SG-UP-02503,INT15,,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+38,SG-WB-05063,INT33,,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+60,SG-WB-05619,INT38,Darjeeling,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+131,SG-RJ-04860,INT32,Kota,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+153,SG-MH-01050,INT08,Thane,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+155,SG-MH-01050,INT08,Thane,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+167,SG-RJ-04296,INT29,Udaipur,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+186,SG-WB-05261,INT36,Bardhaman,2026-11-02,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+295,SG-MH-00931,INT06,Nashik,2026-11-03,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+357,SG-BR-03194,INT22,,2026-11-03,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+442,SG-UP-02120,INT13,,2026-11-04,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+476,SG-WB-05505,INT35,Bardhaman,2026-11-04,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+513,SG-WB-05645,INT39,Murshidabad,2026-11-04,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+583,SG-UP-01917,INT12,Varanasi,2026-11-04,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+600,SG-RJ-04867,INT31,Kota,2026-11-04,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+759,SG-RJ-04405,INT29,Udaipur,2026-11-05,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+876,SG-MH-01149,INT07,Thane,2026-11-05,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+892,SG-BR-03256,INT22,,2026-11-06,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1033,SG-BR-03356,INT22,Muzaffarpur,2026-11-06,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1084,SG-UP-01673,INT11,Varanasi,2026-11-06,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1097,SG-RJ-04793,INT32,,2026-11-06,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1118,SG-MH-00973,INT05,Nashik,2026-11-06,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1139,SG-RJ-04465,INT29,,2026-11-07,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1172,SG-WB-05133,INT34,,2026-11-07,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1203,SG-MH-00347,INT03,,2026-11-07,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1287,SG-MH-00185,INT02,Pune,2026-11-07,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1318,SG-WB-05718,INT39,Murshidabad,2026-11-07,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1378,SG-BR-03241,INT21,Muzaffarpur,2026-11-08,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1441,SG-WB-05224,INT36,,2026-11-08,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1489,SG-MH-01165,INT08,Thane,2026-11-08,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1575,SG-BR-03103,INT20,,2026-11-09,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1842,SG-BR-02819,INT17,Patna,2026-11-10,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1849,SG-MH-00215,INT02,Pune,2026-11-10,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1871,SG-RJ-04104,INT28,Jodhpur,2026-11-10,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1914,SG-WB-05107,INT34,Kolkata,2026-11-10,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+1988,SG-UP-01411,INT10,Lucknow,2026-11-11,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2106,SG-RJ-04624,INT32,,2026-11-11,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2128,SG-UP-02066,INT13,,2026-11-11,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2136,SG-RJ-03943,INT26,Jaipur,2026-11-11,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2176,SG-RJ-04402,INT29,,2026-11-11,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2213,SG-BR-03185,INT22,Muzaffarpur,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2234,SG-RJ-04518,INT29,,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2237,SG-RJ-04342,INT30,,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2257,SG-RJ-04449,INT29,Udaipur,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2299,SG-MH-01130,INT07,,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2361,SG-MH-00180,INT02,Pune,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2396,SG-UP-01439,INT10,,2026-11-12,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2558,SG-WB-05403,INT35,,2026-11-13,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2676,SG-MH-01161,INT07,Thane,2026-11-13,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2740,SG-RJ-04619,INT31,,2026-11-14,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2760,SG-MH-00858,INT05,,2026-11-14,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2880,SG-UP-01869,INT12,Varanasi,2026-11-14,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+2886,SG-BR-03011,INT19,,2026-11-14,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3102,SG-BR-03215,INT22,,2026-11-15,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3106,SG-UP-01747,INT11,Varanasi,2026-11-15,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3148,SG-UP-01545,INT10,,2026-11-16,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3180,SG-UP-02069,INT14,Agra,2026-11-16,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3313,SG-MH-00623,INT04,,2026-11-16,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3314,SG-MH-00623,INT04,,2026-11-16,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3383,SG-BR-03499,INT23,Bhagalpur,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3396,SG-RJ-04674,INT31,,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3413,SG-MH-00328,INT02,Pune,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3432,SG-RJ-04644,INT32,,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3492,SG-RJ-04492,INT29,Udaipur,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3502,SG-BR-03489,INT23,,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3541,SG-BR-02974,INT19,Gaya,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3548,SG-BR-03047,INT19,,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3556,SG-MH-00422,INT04,,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3560,SG-MH-00831,INT05,Nashik,2026-11-17,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3579,SG-UP-01801,INT11,,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3640,SG-UP-01985,INT14,,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3676,SG-BR-03077,INT20,Gaya,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3697,SG-MH-00525,INT03,Nagpur,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3747,SG-UP-01333,INT09,,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3765,SG-RJ-04437,INT29,,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3766,SG-RJ-04437,INT29,,2026-11-18,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+3860,SG-BR-03384,INT22,Muzaffarpur,2026-11-19,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4003,SG-MH-01064,INT07,,2026-11-19,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4020,SG-RJ-04566,INT29,,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4080,SG-WB-05648,INT40,Murshidabad,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4081,SG-WB-05648,INT40,Murshidabad,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4085,SG-BR-03333,INT22,,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4205,SG-WB-05726,INT39,Murshidabad,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4213,SG-MH-00453,INT04,Nagpur,2026-11-20,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4341,SG-MH-00054,INT02,Pune,2026-11-21,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4449,SG-RJ-04401,INT29,Udaipur,2026-11-22,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4601,SG-UP-02261,INT13,Agra,2026-11-22,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4610,SG-BR-03708,INT24,Bhagalpur,2026-11-22,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4616,SG-BR-03397,INT22,,2026-11-22,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4713,SG-WB-05095,INT34,Kolkata,2026-11-23,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4836,SG-MH-00176,INT01,,2026-11-23,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4840,SG-UP-01954,INT12,Varanasi,2026-11-23,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4866,SG-BR-03415,INT22,,2026-11-24,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+4902,SG-RJ-03948,INT25,,2026-11-24,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5140,SG-RJ-04322,INT29,Udaipur,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5171,SG-UP-02197,INT13,,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5198,SG-RJ-04376,INT29,Udaipur,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5209,SG-BR-02613,INT17,Patna,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5235,SG-RJ-04216,INT28,Jodhpur,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5261,SG-WB-05473,INT36,,2026-11-25,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5279,SG-MH-00993,INT08,Thane,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5330,SG-RJ-04717,INT31,,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5355,SG-RJ-03947,INT26,Jaipur,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5418,SG-WB-05539,INT37,Darjeeling,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5488,SG-MH-00397,INT03,Nagpur,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5501,SG-RJ-04642,INT32,Kota,2026-11-26,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5523,SG-BR-03715,INT23,Bhagalpur,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5583,SG-WB-04999,INT33,,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5618,SG-RJ-04184,INT28,Jodhpur,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5631,SG-MH-00815,INT06,Nashik,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5660,SG-UP-02410,INT15,,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5687,SG-RJ-04138,INT28,Jodhpur,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5708,SG-BR-02717,INT18,,2026-11-27,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5774,SG-MH-01089,INT08,,2026-11-28,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+5822,SG-MH-00252,INT02,,2026-11-28,R01,Completeness,Critical,Mandatory field missing (district or overall satisfaction)
+21,SG-WB-05089,INT34,Kolkata,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+31,SG-MH-00591,INT03,Nagpur,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+37,SG-MH-00935,INT05,Nashik,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+56,SG-BR-03113,INT19,Gaya,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+73,SG-MH-00274,INT01,Pune,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+98,SG-RJ-04290,INT29,Udaipur,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+104,SG-UP-02426,INT16,Kanpur Nagar,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+124,SG-MH-00583,INT03,Nagpur,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+143,SG-UP-02103,INT14,Agra,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+149,SG-BR-03204,INT21,Muzaffarpur,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+169,SG-UP-02464,INT16,Kanpur Nagar,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+192,SG-UP-02394,INT15,Kanpur Nagar,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+193,SG-RJ-04266,INT28,Jodhpur,2026-11-02,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+237,SG-WB-05290,INT35,Bardhaman,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+254,SG-BR-02864,INT18,Patna,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+271,SG-WB-04937,INT33,Kolkata,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+302,SG-UP-01988,INT14,Agra,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+325,SG-UP-02064,INT13,Agra,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+367,SG-UP-01532,INT09,Lucknow,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+369,SG-WB-05341,INT36,Bardhaman,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+375,SG-MH-00779,INT05,Nashik,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+386,SG-BR-03218,INT22,Muzaffarpur,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+388,SG-BR-02865,INT18,Patna,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+407,SG-WB-05786,INT40,Murshidabad,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+413,SG-BR-03311,INT22,Muzaffarpur,2026-11-03,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+450,SG-MH-00005,INT01,Pune,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+469,SG-UP-01860,INT12,Varanasi,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+471,SG-RJ-04444,INT29,Udaipur,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+488,SG-RJ-03788,INT25,Jaipur,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+541,SG-RJ-04454,INT29,Udaipur,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+602,SG-BR-02812,INT17,Patna,2026-11-04,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+623,SG-RJ-04287,INT29,Udaipur,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+697,SG-MH-01169,INT07,Thane,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+699,SG-MH-01169,INT07,Thane,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+785,SG-UP-01498,INT09,Lucknow,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+793,SG-MH-01167,INT07,Thane,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+805,SG-MH-01263,INT07,Thane,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+808,SG-WB-05042,INT33,Kolkata,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+821,SG-MH-00292,INT02,Pune,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+825,SG-MH-00149,INT02,Pune,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+862,SG-RJ-04151,INT27,Jodhpur,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+867,SG-WB-05124,INT34,Kolkata,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+869,SG-WB-05335,INT35,Bardhaman,2026-11-05,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+889,SG-WB-05729,INT40,Murshidabad,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+919,SG-WB-05016,INT34,Kolkata,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+939,SG-MH-01180,INT07,Thane,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+965,SG-MH-00102,INT01,Pune,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+966,SG-MH-00102,INT01,Pune,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1004,SG-BR-02992,INT20,Gaya,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1019,SG-MH-00816,INT05,Nashik,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1023,SG-MH-00060,INT02,Pune,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1029,SG-UP-02468,INT16,Kanpur Nagar,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1115,SG-MH-00334,INT02,Pune,2026-11-06,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1139,SG-RJ-04465,INT29,,2026-11-07,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1177,SG-UP-01708,INT12,Varanasi,2026-11-07,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1262,SG-MH-00631,INT03,Nagpur,2026-11-07,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1265,SG-WB-05236,INT35,Bardhaman,2026-11-07,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1279,SG-UP-02243,INT14,Agra,2026-11-07,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1341,SG-RJ-04257,INT28,Jodhpur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1344,SG-RJ-03986,INT26,Jaipur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1359,SG-MH-00483,INT04,Nagpur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1389,SG-BR-03051,INT19,Gaya,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1391,SG-UP-01759,INT12,Varanasi,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1393,SG-UP-01743,INT12,Varanasi,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1419,SG-RJ-03772,INT26,Jaipur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1423,SG-RJ-04208,INT28,Jodhpur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1456,SG-MH-00885,INT06,Nashik,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1534,SG-RJ-03925,INT26,Jaipur,2026-11-08,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1573,SG-WB-05331,INT36,Bardhaman,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1576,SG-RJ-04894,INT32,Kota,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1611,SG-MH-00968,INT05,Nashik,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1614,SG-BR-02891,INT17,Patna,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1685,SG-WB-05163,INT33,Kolkata,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1691,SG-RJ-04694,INT31,Kota,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1745,SG-BR-03127,INT19,Gaya,2026-11-09,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1790,SG-UP-01679,INT11,Varanasi,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1794,SG-BR-03123,INT20,Gaya,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1814,SG-MH-00696,INT05,Nashik,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1821,SG-RJ-04608,INT31,Kota,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1873,SG-BR-03394,INT22,Muzaffarpur,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1888,SG-RJ-04513,INT29,Udaipur,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1914,SG-WB-05107,INT34,Kolkata,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1916,SG-BR-02835,INT17,Patna,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1937,SG-WB-05359,INT35,Bardhaman,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1963,SG-BR-02772,INT18,Patna,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1967,SG-RJ-04722,INT32,Kota,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1973,SG-MH-00146,INT02,Pune,2026-11-10,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+1983,SG-MH-00190,INT02,Pune,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2009,SG-RJ-04102,INT28,Jodhpur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2010,SG-RJ-04102,INT28,Jodhpur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2061,SG-BR-03268,INT21,Muzaffarpur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2062,SG-UP-01409,INT10,Lucknow,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2124,SG-RJ-04436,INT29,Udaipur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2144,SG-RJ-04301,INT30,Udaipur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2145,SG-RJ-04301,INT30,Udaipur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2160,SG-UP-01760,INT11,Varanasi,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2165,SG-RJ-04018,INT25,Jaipur,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2174,SG-UP-02288,INT16,Kanpur Nagar,2026-11-11,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2305,SG-UP-02472,INT16,Kanpur Nagar,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2314,SG-MH-01306,INT07,Thane,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2320,SG-BR-03284,INT21,Muzaffarpur,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2339,SG-UP-01994,INT14,Agra,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2392,SG-UP-01836,INT12,Varanasi,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2397,SG-MH-00693,INT05,Nashik,2026-11-12,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2473,SG-RJ-04343,INT30,Udaipur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2480,SG-RJ-04239,INT28,Jodhpur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2505,SG-MH-01155,INT07,Thane,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2539,SG-BR-03044,INT19,Gaya,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2545,SG-UP-01822,INT12,Varanasi,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2552,SG-RJ-04074,INT28,Jodhpur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2560,SG-MH-00132,INT01,Pune,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2583,SG-MH-00960,INT06,Nashik,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2598,SG-RJ-04370,INT30,Udaipur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2603,SG-MH-01267,INT07,Thane,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2651,SG-RJ-04328,INT30,Udaipur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2652,SG-MH-01107,INT07,Thane,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2661,SG-BR-02799,INT18,Patna,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2677,SG-BR-03511,INT23,Bhagalpur,2026-11-13,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2724,SG-RJ-04588,INT32,Kota,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2729,SG-WB-05678,INT40,Murshidabad,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2753,SG-MH-00304,INT02,Pune,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2772,SG-MH-00637,INT04,Nagpur,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2794,SG-WB-05312,INT35,Bardhaman,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2804,SG-UP-02219,INT13,Agra,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2818,SG-UP-02252,INT13,Agra,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2825,SG-WB-04985,INT34,Kolkata,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2847,SG-BR-03224,INT22,Muzaffarpur,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2871,SG-MH-00332,INT01,Pune,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2875,SG-RJ-04393,INT29,Udaipur,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2876,SG-RJ-04393,INT29,Udaipur,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2877,SG-UP-02035,INT14,Agra,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2881,SG-RJ-04845,INT31,Kota,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2901,SG-BR-02650,INT18,Patna,2026-11-14,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2920,SG-RJ-04198,INT27,Jodhpur,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2944,SG-RJ-03799,INT26,Jaipur,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2960,SG-UP-02295,INT16,Kanpur Nagar,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2994,SG-MH-00889,INT06,Nashik,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+2996,SG-RJ-04367,INT29,Udaipur,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3070,SG-UP-01520,INT10,Lucknow,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3089,SG-BR-03337,INT21,Muzaffarpur,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3102,SG-BR-03215,INT22,,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3109,SG-RJ-04106,INT28,Jodhpur,2026-11-15,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3230,SG-RJ-04757,INT32,Kota,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3233,SG-RJ-04852,INT32,Kota,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3235,SG-RJ-04841,INT32,Kota,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3244,SG-WB-05637,INT38,Darjeeling,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3264,SG-RJ-04484,INT29,Udaipur,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3265,SG-RJ-04484,INT29,Udaipur,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3269,SG-RJ-03998,INT25,Jaipur,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3302,SG-BR-02612,INT17,Patna,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3311,SG-MH-00352,INT03,Nagpur,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3338,SG-MH-00552,INT04,Nagpur,2026-11-16,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3352,SG-RJ-04183,INT28,Jodhpur,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3377,SG-WB-05589,INT38,Darjeeling,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3401,SG-MH-00593,INT03,Nagpur,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3423,SG-MH-00122,INT02,Pune,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3430,SG-RJ-04044,INT26,Jaipur,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3465,SG-WB-05374,INT36,Bardhaman,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3492,SG-RJ-04492,INT29,Udaipur,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3515,SG-WB-05412,INT35,Bardhaman,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3528,SG-RJ-04687,INT32,Kota,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3561,SG-RJ-04404,INT30,Udaipur,2026-11-17,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3603,SG-RJ-04535,INT30,Udaipur,2026-11-18,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3687,SG-MH-00391,INT03,Nagpur,2026-11-18,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3738,SG-UP-01891,INT11,Varanasi,2026-11-18,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3775,SG-UP-01981,INT14,Agra,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3791,SG-WB-05235,INT36,Bardhaman,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3810,SG-UP-01772,INT11,Varanasi,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3822,SG-UP-02528,INT15,Kanpur Nagar,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3827,SG-MH-00519,INT04,Nagpur,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3840,SG-WB-05768,INT40,Murshidabad,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3857,SG-BR-03319,INT22,Muzaffarpur,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3862,SG-UP-02429,INT16,Kanpur Nagar,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3879,SG-MH-00941,INT06,Nashik,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3891,SG-RJ-04591,INT31,Kota,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3896,SG-MH-00014,INT02,Pune,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3907,SG-WB-05724,INT40,Murshidabad,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3908,SG-BR-02904,INT17,Patna,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3931,SG-MH-00870,INT05,Nashik,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3940,SG-WB-05086,INT33,Kolkata,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3943,SG-BR-03493,INT23,Bhagalpur,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3949,SG-MH-01090,INT07,Thane,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+3978,SG-RJ-04873,INT31,Kota,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4001,SG-RJ-04735,INT32,Kota,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4005,SG-MH-01081,INT07,Thane,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4009,SG-BR-03007,INT20,Gaya,2026-11-19,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4031,SG-WB-05627,INT37,Darjeeling,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4044,SG-RJ-04439,INT29,Udaipur,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4108,SG-RJ-03735,INT26,Jaipur,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4110,SG-MH-01238,INT07,Thane,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4114,SG-UP-02009,INT14,Agra,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4126,SG-UP-02564,INT16,Kanpur Nagar,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4127,SG-MH-01140,INT08,Thane,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4129,SG-WB-05668,INT40,Murshidabad,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4138,SG-WB-05449,INT35,Bardhaman,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4161,SG-MH-00645,INT05,Nashik,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4168,SG-MH-00467,INT04,Nagpur,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4198,SG-UP-01843,INT12,Varanasi,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4218,SG-MH-00086,INT02,Pune,2026-11-20,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4258,SG-UP-01957,INT11,Varanasi,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4264,SG-UP-01403,INT10,Lucknow,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4300,SG-RJ-03889,INT26,Jaipur,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4311,SG-UP-01634,INT10,Lucknow,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4312,SG-MH-00329,INT02,Pune,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4320,SG-BR-02872,INT18,Patna,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4354,SG-WB-05320,INT36,Bardhaman,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4406,SG-BR-03030,INT19,Gaya,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4420,SG-BR-02730,INT17,Patna,2026-11-21,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4449,SG-RJ-04401,INT29,Udaipur,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4459,SG-MH-00398,INT04,Nagpur,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4470,SG-UP-01727,INT11,Varanasi,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4515,SG-UP-02089,INT13,Agra,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4525,SG-WB-05727,INT40,Murshidabad,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4607,SG-RJ-04341,INT29,Udaipur,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4613,SG-BR-03300,INT22,Muzaffarpur,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4634,SG-RJ-04683,INT31,Kota,2026-11-22,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4713,SG-WB-05095,INT34,Kolkata,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4718,SG-UP-01709,INT11,Varanasi,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4737,SG-BR-03291,INT21,Muzaffarpur,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4745,SG-BR-02938,INT17,Patna,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4753,SG-RJ-04441,INT30,Udaipur,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4815,SG-BR-02951,INT17,Patna,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4817,SG-UP-01870,INT12,Varanasi,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4840,SG-UP-01954,INT12,Varanasi,2026-11-23,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4866,SG-BR-03415,INT22,,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4869,SG-BR-03620,INT23,Bhagalpur,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4875,SG-MH-00881,INT05,Nashik,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4877,SG-RJ-03999,INT26,Jaipur,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4906,SG-WB-05711,INT39,Murshidabad,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4918,SG-MH-00405,INT04,Nagpur,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4928,SG-UP-01629,INT10,Lucknow,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4950,SG-RJ-04475,INT29,Udaipur,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4960,SG-WB-05430,INT36,Bardhaman,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4973,SG-MH-00664,INT06,Nashik,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4977,SG-MH-00101,INT02,Pune,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+4990,SG-RJ-03929,INT26,Jaipur,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5024,SG-RJ-04910,INT31,Kota,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5036,SG-UP-01475,INT09,Lucknow,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5060,SG-BR-02909,INT18,Patna,2026-11-24,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5079,SG-RJ-04424,INT29,Udaipur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5081,SG-BR-03301,INT21,Muzaffarpur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5097,SG-MH-00222,INT02,Pune,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5129,SG-MH-00916,INT05,Nashik,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5134,SG-BR-03219,INT21,Muzaffarpur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5138,SG-UP-01887,INT12,Varanasi,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5139,SG-BR-02952,INT19,Gaya,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5145,SG-RJ-04362,INT30,Udaipur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5152,SG-MH-00548,INT04,Nagpur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5153,SG-BR-02921,INT17,Patna,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5187,SG-BR-03395,INT22,Muzaffarpur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5221,SG-MH-00638,INT04,Nagpur,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5231,SG-MH-00148,INT01,Pune,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5233,SG-MH-00042,INT01,Pune,2026-11-25,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5301,SG-BR-02738,INT18,Patna,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5323,SG-MH-01142,INT07,Thane,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5383,SG-WB-05212,INT34,Kolkata,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5407,SG-RJ-04809,INT32,Kota,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5430,SG-MH-01214,INT07,Thane,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5458,SG-MH-01174,INT07,Thane,2026-11-26,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5551,SG-UP-02475,INT15,Kanpur Nagar,2026-11-27,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5560,SG-WB-05730,INT40,Murshidabad,2026-11-27,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5666,SG-UP-01596,INT10,Lucknow,2026-11-27,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5741,SG-UP-01786,INT11,Varanasi,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5748,SG-WB-05350,INT35,Bardhaman,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5813,SG-MH-00366,INT04,Nagpur,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5818,SG-UP-01623,INT09,Lucknow,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5861,SG-BR-02619,INT17,Patna,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5865,SG-BR-03649,INT24,Bhagalpur,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5866,SG-BR-03649,INT24,Bhagalpur,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+5867,SG-MH-00948,INT05,Nashik,2026-11-28,R02,Completeness,Warning,Demographic field missing (age / gender / education)
+339,SG-UP-02370,INT15,Kanpur Nagar,2026-11-03,R03,Validity,Critical,Rating outside the 1-5 scale
+357,SG-BR-03194,INT22,,2026-11-03,R03,Validity,Critical,Rating outside the 1-5 scale
+362,SG-WB-05486,INT35,Bardhaman,2026-11-03,R03,Validity,Critical,Rating outside the 1-5 scale
+460,SG-UP-02342,INT15,Kanpur Nagar,2026-11-04,R03,Validity,Critical,Rating outside the 1-5 scale
+482,SG-UP-02415,INT16,Kanpur Nagar,2026-11-04,R03,Validity,Critical,Rating outside the 1-5 scale
+555,SG-WB-05542,INT38,Darjeeling,2026-11-04,R03,Validity,Critical,Rating outside the 1-5 scale
+570,SG-BR-03076,INT20,Gaya,2026-11-04,R03,Validity,Critical,Rating outside the 1-5 scale
+629,SG-UP-02131,INT14,Agra,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+641,SG-BR-03502,INT24,Bhagalpur,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+657,SG-WB-05426,INT36,Bardhaman,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+706,SG-RJ-04645,INT32,Kota,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+791,SG-RJ-04426,INT30,Udaipur,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+835,SG-MH-00463,INT04,Nagpur,2026-11-05,R03,Validity,Critical,Rating outside the 1-5 scale
+895,SG-UP-01387,INT09,Lucknow,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+920,SG-WB-05271,INT36,Bardhaman,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+985,SG-UP-02350,INT15,Kanpur Nagar,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+1002,SG-MH-01280,INT07,Thane,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+1095,SG-MH-01119,INT07,Thane,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+1122,SG-MH-01297,INT07,Thane,2026-11-06,R03,Validity,Critical,Rating outside the 1-5 scale
+1142,SG-BR-03682,INT23,Bhagalpur,2026-11-07,R03,Validity,Critical,Rating outside the 1-5 scale
+1195,SG-WB-05032,INT33,Kolkata,2026-11-07,R03,Validity,Critical,Rating outside the 1-5 scale
+1252,SG-RJ-04589,INT31,Kota,2026-11-07,R03,Validity,Critical,Rating outside the 1-5 scale
+1370,SG-BR-03079,INT19,Gaya,2026-11-08,R03,Validity,Critical,Rating outside the 1-5 scale
+1382,SG-MH-00507,INT03,Nagpur,2026-11-08,R03,Validity,Critical,Rating outside the 1-5 scale
+1465,SG-RJ-04429,INT29,Udaipur,2026-11-08,R03,Validity,Critical,Rating outside the 1-5 scale
+1466,SG-RJ-04429,INT29,Udaipur,2026-11-08,R03,Validity,Critical,Rating outside the 1-5 scale
+1569,SG-RJ-04537,INT30,Udaipur,2026-11-09,R03,Validity,Critical,Rating outside the 1-5 scale
+1866,SG-MH-01237,INT08,Thane,2026-11-10,R03,Validity,Critical,Rating outside the 1-5 scale
+1945,SG-UP-01569,INT09,Lucknow,2026-11-10,R03,Validity,Critical,Rating outside the 1-5 scale
+1957,SG-UP-01492,INT10,Lucknow,2026-11-10,R03,Validity,Critical,Rating outside the 1-5 scale
+2018,SG-UP-02080,INT14,Agra,2026-11-11,R03,Validity,Critical,Rating outside the 1-5 scale
+2141,SG-RJ-04744,INT31,Kota,2026-11-11,R03,Validity,Critical,Rating outside the 1-5 scale
+2142,SG-WB-05085,INT33,Kolkata,2026-11-11,R03,Validity,Critical,Rating outside the 1-5 scale
+2205,SG-MH-00402,INT03,Nagpur,2026-11-12,R03,Validity,Critical,Rating outside the 1-5 scale
+2324,SG-WB-05740,INT40,Murshidabad,2026-11-12,R03,Validity,Critical,Rating outside the 1-5 scale
+2369,SG-UP-01744,INT12,Varanasi,2026-11-12,R03,Validity,Critical,Rating outside the 1-5 scale
+2381,SG-UP-01368,INT09,Lucknow,2026-11-12,R03,Validity,Critical,Rating outside the 1-5 scale
+2451,SG-BR-02627,INT17,Patna,2026-11-12,R03,Validity,Critical,Rating outside the 1-5 scale
+2535,SG-MH-00297,INT01,Pune,2026-11-13,R03,Validity,Critical,Rating outside the 1-5 scale
+2567,SG-UP-02207,INT13,Agra,2026-11-13,R03,Validity,Critical,Rating outside the 1-5 scale
+2673,SG-MH-00802,INT05,Nashik,2026-11-13,R03,Validity,Critical,Rating outside the 1-5 scale
+2810,SG-UP-01906,INT12,Varanasi,2026-11-14,R03,Validity,Critical,Rating outside the 1-5 scale
+2813,SG-WB-05702,INT40,Murshidabad,2026-11-14,R03,Validity,Critical,Rating outside the 1-5 scale
+2828,SG-RJ-03963,INT25,Jaipur,2026-11-14,R03,Validity,Critical,Rating outside the 1-5 scale
+2850,SG-UP-01419,INT09,Lucknow,2026-11-14,R03,Validity,Critical,Rating outside the 1-5 scale
+2915,SG-BR-02683,INT18,Patna,2026-11-15,R03,Validity,Critical,Rating outside the 1-5 scale
+2956,SG-WB-05741,INT40,Murshidabad,2026-11-15,R03,Validity,Critical,Rating outside the 1-5 scale
+2962,SG-RJ-04072,INT28,Jodhpur,2026-11-15,R03,Validity,Critical,Rating outside the 1-5 scale
+3041,SG-MH-00837,INT06,Nashik,2026-11-15,R03,Validity,Critical,Rating outside the 1-5 scale
+3142,SG-BR-03570,INT24,Bhagalpur,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3211,SG-MH-01302,INT08,Thane,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3225,SG-UP-01872,INT12,Varanasi,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3259,SG-RJ-04248,INT27,Jodhpur,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3313,SG-MH-00623,INT04,,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3314,SG-MH-00623,INT04,,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3334,SG-RJ-04904,INT32,Kota,2026-11-16,R03,Validity,Critical,Rating outside the 1-5 scale
+3376,SG-UP-01343,INT09,Lucknow,2026-11-17,R03,Validity,Critical,Rating outside the 1-5 scale
+3430,SG-RJ-04044,INT26,Jaipur,2026-11-17,R03,Validity,Critical,Rating outside the 1-5 scale
+3436,SG-RJ-04443,INT30,Udaipur,2026-11-17,R03,Validity,Critical,Rating outside the 1-5 scale
+3491,SG-RJ-03734,INT26,Jaipur,2026-11-17,R03,Validity,Critical,Rating outside the 1-5 scale
+3575,SG-BR-03085,INT19,Gaya,2026-11-18,R03,Validity,Critical,Rating outside the 1-5 scale
+3585,SG-RJ-04833,INT32,Kota,2026-11-18,R03,Validity,Critical,Rating outside the 1-5 scale
+3825,SG-RJ-04690,INT31,Kota,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+3859,SG-RJ-04226,INT27,Jodhpur,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+3886,SG-BR-02936,INT18,Patna,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+3905,SG-RJ-04590,INT32,Kota,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+3922,SG-WB-05237,INT35,Bardhaman,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+3927,SG-UP-02363,INT16,Kanpur Nagar,2026-11-19,R03,Validity,Critical,Rating outside the 1-5 scale
+4043,SG-MH-01007,INT08,Thane,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4045,SG-BR-03705,INT24,Bhagalpur,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4058,SG-MH-01273,INT07,Thane,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4184,SG-RJ-04354,INT29,Udaipur,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4186,SG-RJ-04354,INT29,Udaipur,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4220,SG-UP-01630,INT09,Lucknow,2026-11-20,R03,Validity,Critical,Rating outside the 1-5 scale
+4316,SG-MH-00448,INT04,Nagpur,2026-11-21,R03,Validity,Critical,Rating outside the 1-5 scale
+4366,SG-UP-02347,INT16,Kanpur Nagar,2026-11-21,R03,Validity,Critical,Rating outside the 1-5 scale
+4440,SG-WB-05136,INT33,Kolkata,2026-11-21,R03,Validity,Critical,Rating outside the 1-5 scale
+4474,SG-UP-02149,INT14,Agra,2026-11-22,R03,Validity,Critical,Rating outside the 1-5 scale
+4510,SG-BR-02850,INT18,Patna,2026-11-22,R03,Validity,Critical,Rating outside the 1-5 scale
+4576,SG-WB-05515,INT38,Darjeeling,2026-11-22,R03,Validity,Critical,Rating outside the 1-5 scale
+4697,SG-UP-01575,INT09,Lucknow,2026-11-23,R03,Validity,Critical,Rating outside the 1-5 scale
+4752,SG-MH-00320,INT02,Pune,2026-11-23,R03,Validity,Critical,Rating outside the 1-5 scale
+4797,SG-UP-01735,INT11,Varanasi,2026-11-23,R03,Validity,Critical,Rating outside the 1-5 scale
+4807,SG-WB-05621,INT37,Darjeeling,2026-11-23,R03,Validity,Critical,Rating outside the 1-5 scale
+4825,SG-RJ-04534,INT30,Udaipur,2026-11-23,R03,Validity,Critical,Rating outside the 1-5 scale
+4877,SG-RJ-03999,INT26,Jaipur,2026-11-24,R03,Validity,Critical,Rating outside the 1-5 scale
+4972,SG-WB-04992,INT33,Kolkata,2026-11-24,R03,Validity,Critical,Rating outside the 1-5 scale
+4996,SG-WB-05492,INT36,Bardhaman,2026-11-24,R03,Validity,Critical,Rating outside the 1-5 scale
+5093,SG-BR-02614,INT17,Patna,2026-11-25,R03,Validity,Critical,Rating outside the 1-5 scale
+5104,SG-UP-01853,INT12,Varanasi,2026-11-25,R03,Validity,Critical,Rating outside the 1-5 scale
+5161,SG-UP-02119,INT13,Agra,2026-11-25,R03,Validity,Critical,Rating outside the 1-5 scale
+5208,SG-UP-02371,INT15,Kanpur Nagar,2026-11-25,R03,Validity,Critical,Rating outside the 1-5 scale
+5209,SG-BR-02613,INT17,Patna,2026-11-25,R03,Validity,Critical,Rating outside the 1-5 scale
+5334,SG-RJ-04417,INT29,Udaipur,2026-11-26,R03,Validity,Critical,Rating outside the 1-5 scale
+5369,SG-MH-00488,INT03,Nagpur,2026-11-26,R03,Validity,Critical,Rating outside the 1-5 scale
+5374,SG-UP-01327,INT09,Lucknow,2026-11-26,R03,Validity,Critical,Rating outside the 1-5 scale
+5469,SG-BR-03624,INT24,Bhagalpur,2026-11-26,R03,Validity,Critical,Rating outside the 1-5 scale
+5554,SG-BR-03243,INT22,Muzaffarpur,2026-11-27,R03,Validity,Critical,Rating outside the 1-5 scale
+5613,SG-BR-03533,INT23,Bhagalpur,2026-11-27,R03,Validity,Critical,Rating outside the 1-5 scale
+5805,SG-MH-00776,INT05,Nashik,2026-11-28,R03,Validity,Critical,Rating outside the 1-5 scale
+5848,SG-WB-05037,INT34,Kolkata,2026-11-28,R03,Validity,Critical,Rating outside the 1-5 scale
+29,SG-WB-05578,INT38,Darjeeling,2026-11-02,R04,Validity,Critical,Age outside 18-99
+76,SG-UP-01837,INT12,Varanasi,2026-11-02,R04,Validity,Critical,Age outside 18-99
+302,SG-UP-01988,INT14,Agra,2026-11-03,R04,Validity,Critical,Age outside 18-99
+323,SG-WB-05427,INT36,Bardhaman,2026-11-03,R04,Validity,Critical,Age outside 18-99
+476,SG-WB-05505,INT35,Bardhaman,2026-11-04,R04,Validity,Critical,Age outside 18-99
+632,SG-UP-01804,INT12,Varanasi,2026-11-05,R04,Validity,Critical,Age outside 18-99
+633,SG-UP-01804,INT12,Varanasi,2026-11-05,R04,Validity,Critical,Age outside 18-99
+669,SG-WB-05483,INT35,Bardhaman,2026-11-05,R04,Validity,Critical,Age outside 18-99
+689,SG-BR-02745,INT17,Patna,2026-11-05,R04,Validity,Critical,Age outside 18-99
+838,SG-UP-01789,INT12,Varanasi,2026-11-05,R04,Validity,Critical,Age outside 18-99
+959,SG-UP-02518,INT15,Kanpur Nagar,2026-11-06,R04,Validity,Critical,Age outside 18-99
+977,SG-MH-00883,INT06,Nashik,2026-11-06,R04,Validity,Critical,Age outside 18-99
+1103,SG-MH-00561,INT03,Nagpur,2026-11-06,R04,Validity,Critical,Age outside 18-99
+1242,SG-MH-00225,INT01,Pune,2026-11-07,R04,Validity,Critical,Age outside 18-99
+1956,SG-BR-03618,INT23,Bhagalpur,2026-11-10,R04,Validity,Critical,Age outside 18-99
+2135,SG-RJ-03933,INT26,Jaipur,2026-11-11,R04,Validity,Critical,Age outside 18-99
+2403,SG-UP-02479,INT15,Kanpur Nagar,2026-11-12,R04,Validity,Critical,Age outside 18-99
+2428,SG-UP-02417,INT15,Kanpur Nagar,2026-11-12,R04,Validity,Critical,Age outside 18-99
+2495,SG-RJ-04414,INT30,Udaipur,2026-11-13,R04,Validity,Critical,Age outside 18-99
+3278,SG-RJ-04754,INT31,Kota,2026-11-16,R04,Validity,Critical,Age outside 18-99
+3292,SG-UP-01933,INT11,Varanasi,2026-11-16,R04,Validity,Critical,Age outside 18-99
+3620,SG-UP-02517,INT16,Kanpur Nagar,2026-11-18,R04,Validity,Critical,Age outside 18-99
+3772,SG-BR-02741,INT18,Patna,2026-11-19,R04,Validity,Critical,Age outside 18-99
+3804,SG-BR-03560,INT23,Bhagalpur,2026-11-19,R04,Validity,Critical,Age outside 18-99
+4093,SG-WB-04972,INT34,Kolkata,2026-11-20,R04,Validity,Critical,Age outside 18-99
+4184,SG-RJ-04354,INT29,Udaipur,2026-11-20,R04,Validity,Critical,Age outside 18-99
+4186,SG-RJ-04354,INT29,Udaipur,2026-11-20,R04,Validity,Critical,Age outside 18-99
+4285,SG-RJ-04180,INT27,Jodhpur,2026-11-21,R04,Validity,Critical,Age outside 18-99
+4803,SG-MH-00272,INT01,Pune,2026-11-23,R04,Validity,Critical,Age outside 18-99
+4848,SG-MH-00342,INT03,Nagpur,2026-11-23,R04,Validity,Critical,Age outside 18-99
+4907,SG-BR-03072,INT19,Gaya,2026-11-24,R04,Validity,Critical,Age outside 18-99
+4941,SG-WB-05659,INT39,Murshidabad,2026-11-24,R04,Validity,Critical,Age outside 18-99
+4978,SG-MH-00208,INT01,Pune,2026-11-24,R04,Validity,Critical,Age outside 18-99
+5516,SG-BR-02972,INT20,Gaya,2026-11-27,R04,Validity,Critical,Age outside 18-99
+5609,SG-UP-02019,INT13,Agra,2026-11-27,R04,Validity,Critical,Age outside 18-99
+5658,SG-MH-00738,INT05,Nashik,2026-11-27,R04,Validity,Critical,Age outside 18-99
+5922,SG-MH-00819,INT06,Nashik,2026-12-20,R04,Validity,Critical,Age outside 18-99
+24,SG-RJ-03996,INT26,Jaipur,2026-11-02,R05,Validity,Warning,Invalid Indian mobile number
+120,SG-BR-02789,INT17,Patna,2026-11-02,R05,Validity,Warning,Invalid Indian mobile number
+129,SG-BR-03335,INT22,Muzaffarpur,2026-11-02,R05,Validity,Warning,Invalid Indian mobile number
+232,SG-UP-02540,INT16,Kanpur Nagar,2026-11-03,R05,Validity,Warning,Invalid Indian mobile number
+270,SG-RJ-04472,INT29,Udaipur,2026-11-03,R05,Validity,Warning,Invalid Indian mobile number
+278,SG-MH-00558,INT04,Nagpur,2026-11-03,R05,Validity,Warning,Invalid Indian mobile number
+285,SG-BR-02885,INT17,Patna,2026-11-03,R05,Validity,Warning,Invalid Indian mobile number
+416,SG-UP-02139,INT13,Agra,2026-11-03,R05,Validity,Warning,Invalid Indian mobile number
+539,SG-RJ-04394,INT29,Udaipur,2026-11-04,R05,Validity,Warning,Invalid Indian mobile number
+541,SG-RJ-04454,INT29,Udaipur,2026-11-04,R05,Validity,Warning,Invalid Indian mobile number
+572,SG-RJ-04284,INT29,Udaipur,2026-11-04,R05,Validity,Warning,Invalid Indian mobile number
+780,SG-UP-02079,INT13,Agra,2026-11-05,R05,Validity,Warning,Invalid Indian mobile number
+787,SG-MH-00193,INT02,Pune,2026-11-05,R05,Validity,Warning,Invalid Indian mobile number
+864,SG-WB-05385,INT36,Bardhaman,2026-11-05,R05,Validity,Warning,Invalid Indian mobile number
+904,SG-WB-05323,INT35,Bardhaman,2026-11-06,R05,Validity,Warning,Invalid Indian mobile number
+997,SG-WB-05442,INT36,Bardhaman,2026-11-06,R05,Validity,Warning,Invalid Indian mobile number
+1015,SG-MH-01131,INT07,Thane,2026-11-06,R05,Validity,Warning,Invalid Indian mobile number
+1017,SG-RJ-04363,INT29,Udaipur,2026-11-06,R05,Validity,Warning,Invalid Indian mobile number
+1094,SG-UP-01721,INT12,Varanasi,2026-11-06,R05,Validity,Warning,Invalid Indian mobile number
+1165,SG-BR-03343,INT22,Muzaffarpur,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1199,SG-BR-03385,INT22,Muzaffarpur,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1226,SG-MH-00759,INT05,Nashik,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1259,SG-MH-00900,INT05,Nashik,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1273,SG-RJ-04459,INT30,Udaipur,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1282,SG-BR-03398,INT21,Muzaffarpur,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1329,SG-BR-02674,INT18,Patna,2026-11-07,R05,Validity,Warning,Invalid Indian mobile number
+1355,SG-WB-04934,INT33,Kolkata,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1367,SG-MH-00144,INT02,Pune,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1396,SG-BR-02982,INT20,Gaya,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1416,SG-UP-01783,INT12,Varanasi,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1460,SG-RJ-04457,INT29,Udaipur,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1536,SG-MH-00403,INT04,Nagpur,2026-11-08,R05,Validity,Warning,Invalid Indian mobile number
+1567,SG-WB-05748,INT39,Murshidabad,2026-11-09,R05,Validity,Warning,Invalid Indian mobile number
+1600,SG-UP-02424,INT15,Kanpur Nagar,2026-11-09,R05,Validity,Warning,Invalid Indian mobile number
+1629,SG-WB-05201,INT34,Kolkata,2026-11-09,R05,Validity,Warning,Invalid Indian mobile number
+1669,SG-BR-03100,INT19,Gaya,2026-11-09,R05,Validity,Warning,Invalid Indian mobile number
+1683,SG-BR-02611,INT18,Patna,2026-11-09,R05,Validity,Warning,Invalid Indian mobile number
+1785,SG-MH-00159,INT01,Pune,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1817,SG-RJ-03771,INT26,Jaipur,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1831,SG-UP-01524,INT09,Lucknow,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1896,SG-MH-00581,INT03,Nagpur,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1914,SG-WB-05107,INT34,Kolkata,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1971,SG-BR-03255,INT22,Muzaffarpur,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1973,SG-MH-00146,INT02,Pune,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1977,SG-UP-01406,INT10,Lucknow,2026-11-10,R05,Validity,Warning,Invalid Indian mobile number
+1985,SG-RJ-04818,INT31,Kota,2026-11-11,R05,Validity,Warning,Invalid Indian mobile number
+2038,SG-MH-00784,INT06,Nashik,2026-11-11,R05,Validity,Warning,Invalid Indian mobile number
+2094,SG-BR-03717,INT24,Bhagalpur,2026-11-11,R05,Validity,Warning,Invalid Indian mobile number
+2105,SG-RJ-04383,INT29,Udaipur,2026-11-11,R05,Validity,Warning,Invalid Indian mobile number
+2209,SG-MH-00640,INT04,Nagpur,2026-11-12,R05,Validity,Warning,Invalid Indian mobile number
+2316,SG-RJ-04570,INT29,Udaipur,2026-11-12,R05,Validity,Warning,Invalid Indian mobile number
+2390,SG-RJ-03820,INT26,Jaipur,2026-11-12,R05,Validity,Warning,Invalid Indian mobile number
+2448,SG-MH-00079,INT01,Pune,2026-11-12,R05,Validity,Warning,Invalid Indian mobile number
+2603,SG-MH-01267,INT07,Thane,2026-11-13,R05,Validity,Warning,Invalid Indian mobile number
+2605,SG-MH-00822,INT05,Nashik,2026-11-13,R05,Validity,Warning,Invalid Indian mobile number
+2749,SG-RJ-04779,INT31,Kota,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2755,SG-UP-01557,INT10,Lucknow,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2815,SG-BR-03281,INT22,Muzaffarpur,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2824,SG-BR-02628,INT18,Patna,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2826,SG-BR-02628,INT18,Patna,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2852,SG-WB-05682,INT39,Murshidabad,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2882,SG-RJ-04646,INT31,Kota,2026-11-14,R05,Validity,Warning,Invalid Indian mobile number
+2987,SG-MH-00414,INT03,Nagpur,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3009,SG-RJ-04473,INT29,Udaipur,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3021,SG-BR-03631,INT23,Bhagalpur,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3057,SG-RJ-04538,INT29,Udaipur,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3084,SG-UP-02204,INT14,Agra,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3101,SG-BR-02623,INT18,Patna,2026-11-15,R05,Validity,Warning,Invalid Indian mobile number
+3146,SG-UP-01751,INT11,Varanasi,2026-11-16,R05,Validity,Warning,Invalid Indian mobile number
+3260,SG-RJ-04413,INT29,Udaipur,2026-11-16,R05,Validity,Warning,Invalid Indian mobile number
+3441,SG-WB-05108,INT33,Kolkata,2026-11-17,R05,Validity,Warning,Invalid Indian mobile number
+3752,SG-BR-03714,INT23,Bhagalpur,2026-11-18,R05,Validity,Warning,Invalid Indian mobile number
+3875,SG-RJ-04880,INT32,Kota,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+3885,SG-BR-03059,INT19,Gaya,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+3926,SG-MH-01236,INT07,Thane,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+3931,SG-MH-00870,INT05,Nashik,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+3979,SG-BR-02702,INT18,Patna,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+4004,SG-MH-01108,INT07,Thane,2026-11-19,R05,Validity,Warning,Invalid Indian mobile number
+4020,SG-RJ-04566,INT29,,2026-11-20,R05,Validity,Warning,Invalid Indian mobile number
+4087,SG-WB-04932,INT33,Kolkata,2026-11-20,R05,Validity,Warning,Invalid Indian mobile number
+4127,SG-MH-01140,INT08,Thane,2026-11-20,R05,Validity,Warning,Invalid Indian mobile number
+4269,SG-UP-01807,INT11,Varanasi,2026-11-21,R05,Validity,Warning,Invalid Indian mobile number
+4325,SG-BR-02750,INT18,Patna,2026-11-21,R05,Validity,Warning,Invalid Indian mobile number
+4329,SG-WB-04948,INT34,Kolkata,2026-11-21,R05,Validity,Warning,Invalid Indian mobile number
+4331,SG-WB-05066,INT33,Kolkata,2026-11-21,R05,Validity,Warning,Invalid Indian mobile number
+4410,SG-WB-05064,INT33,Kolkata,2026-11-21,R05,Validity,Warning,Invalid Indian mobile number
+4542,SG-WB-05421,INT35,Bardhaman,2026-11-22,R05,Validity,Warning,Invalid Indian mobile number
+4590,SG-WB-05348,INT35,Bardhaman,2026-11-22,R05,Validity,Warning,Invalid Indian mobile number
+4600,SG-RJ-04263,INT27,Jodhpur,2026-11-22,R05,Validity,Warning,Invalid Indian mobile number
+4607,SG-RJ-04341,INT29,Udaipur,2026-11-22,R05,Validity,Warning,Invalid Indian mobile number
+4661,SG-MH-00793,INT06,Nashik,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4680,SG-BR-03042,INT19,Gaya,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4699,SG-BR-03013,INT19,Gaya,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4810,SG-RJ-04789,INT31,Kota,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4813,SG-MH-00584,INT04,Nagpur,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4839,SG-UP-02483,INT16,Kanpur Nagar,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4855,SG-BR-02843,INT18,Patna,2026-11-23,R05,Validity,Warning,Invalid Indian mobile number
+4884,SG-UP-01367,INT10,Lucknow,2026-11-24,R05,Validity,Warning,Invalid Indian mobile number
+4916,SG-UP-01320,INT10,Lucknow,2026-11-24,R05,Validity,Warning,Invalid Indian mobile number
+4917,SG-UP-01320,INT10,Lucknow,2026-11-24,R05,Validity,Warning,Invalid Indian mobile number
+4950,SG-RJ-04475,INT29,Udaipur,2026-11-24,R05,Validity,Warning,Invalid Indian mobile number
+4964,SG-WB-05487,INT36,Bardhaman,2026-11-24,R05,Validity,Warning,Invalid Indian mobile number
+5080,SG-RJ-04485,INT29,Udaipur,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5094,SG-UP-01846,INT12,Varanasi,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5182,SG-UP-01396,INT09,Lucknow,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5214,SG-WB-05117,INT33,Kolkata,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5220,SG-RJ-04820,INT31,Kota,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5221,SG-MH-00638,INT04,Nagpur,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5253,SG-RJ-04486,INT29,Udaipur,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5255,SG-RJ-04486,INT29,Udaipur,2026-11-25,R05,Validity,Warning,Invalid Indian mobile number
+5319,SG-RJ-04244,INT28,Jodhpur,2026-11-26,R05,Validity,Warning,Invalid Indian mobile number
+5473,SG-MH-00639,INT04,Nagpur,2026-11-26,R05,Validity,Warning,Invalid Indian mobile number
+5496,SG-WB-05456,INT35,Bardhaman,2026-11-26,R05,Validity,Warning,Invalid Indian mobile number
+5574,SG-RJ-04396,INT29,Udaipur,2026-11-27,R05,Validity,Warning,Invalid Indian mobile number
+5636,SG-UP-01624,INT09,Lucknow,2026-11-27,R05,Validity,Warning,Invalid Indian mobile number
+5655,SG-RJ-03919,INT25,Jaipur,2026-11-27,R05,Validity,Warning,Invalid Indian mobile number
+5758,SG-BR-03562,INT23,Bhagalpur,2026-11-28,R05,Validity,Warning,Invalid Indian mobile number
+5766,SG-MH-01016,INT08,Thane,2026-11-28,R05,Validity,Warning,Invalid Indian mobile number
+5832,SG-UP-02202,INT13,Agra,2026-11-28,R05,Validity,Warning,Invalid Indian mobile number
+5834,SG-RJ-04114,INT27,Jodhpur,2026-11-28,R05,Validity,Warning,Invalid Indian mobile number
+52,SG-BR-02670,INT18,Patna,2026-11-02,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+152,SG-UP-01336,INT10,Lucknow,2026-11-02,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+155,SG-MH-01050,INT08,Thane,2026-11-02,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+156,SG-RJ-04525,INT29,Udaipur,2026-11-02,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+203,SG-MH-00502,INT04,Nagpur,2026-11-02,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+234,SG-RJ-04119,INT28,Jodhpur,2026-11-03,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+289,SG-UP-01863,INT11,Varanasi,2026-11-03,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+349,SG-WB-05790,INT40,Murshidabad,2026-11-03,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+381,SG-RJ-04684,INT31,Kota,2026-11-03,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+403,SG-WB-05269,INT36,Bardhaman,2026-11-03,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+633,SG-UP-01804,INT12,Varanasi,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+650,SG-RJ-04324,INT29,Udaipur,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+659,SG-MH-00545,INT03,Nagpur,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+699,SG-MH-01169,INT07,Thane,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+766,SG-UP-02388,INT15,Kanpur Nagar,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+777,SG-BR-03347,INT21,Muzaffarpur,2026-11-05,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+909,SG-RJ-03783,INT25,Jaipur,2026-11-06,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+955,SG-UP-02229,INT14,Agra,2026-11-06,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+966,SG-MH-00102,INT01,Pune,2026-11-06,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+971,SG-BR-03166,INT22,Muzaffarpur,2026-11-06,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1082,SG-RJ-04650,INT31,Kota,2026-11-06,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1151,SG-BR-03707,INT23,Bhagalpur,2026-11-07,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1183,SG-RJ-03952,INT25,Jaipur,2026-11-07,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1185,SG-RJ-04553,INT29,Udaipur,2026-11-07,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1207,SG-RJ-04580,INT32,Kota,2026-11-07,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1432,SG-UP-01420,INT09,Lucknow,2026-11-08,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1466,SG-RJ-04429,INT29,Udaipur,2026-11-08,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1543,SG-RJ-04729,INT32,Kota,2026-11-08,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1589,SG-RJ-04898,INT31,Kota,2026-11-09,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1655,SG-BR-03163,INT21,Muzaffarpur,2026-11-09,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1737,SG-MH-00600,INT04,Nagpur,2026-11-09,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1746,SG-UP-01587,INT09,Lucknow,2026-11-09,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1875,SG-RJ-04510,INT29,Udaipur,2026-11-10,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1954,SG-BR-03530,INT23,Bhagalpur,2026-11-10,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+1990,SG-MH-00169,INT02,Pune,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2010,SG-RJ-04102,INT28,Jodhpur,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2091,SG-RJ-04305,INT29,Udaipur,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2168,SG-WB-05024,INT33,Kolkata,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2169,SG-BR-03616,INT24,Bhagalpur,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2171,SG-WB-05439,INT36,Bardhaman,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2197,SG-UP-02500,INT16,Kanpur Nagar,2026-11-11,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2239,SG-RJ-04380,INT29,Udaipur,2026-11-12,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2296,SG-BR-03208,INT22,Muzaffarpur,2026-11-12,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2331,SG-UP-01384,INT09,Lucknow,2026-11-12,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2431,SG-RJ-04723,INT31,Kota,2026-11-12,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2486,SG-MH-00806,INT05,Nashik,2026-11-13,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2537,SG-MH-01213,INT08,Thane,2026-11-13,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2658,SG-RJ-04344,INT29,Udaipur,2026-11-13,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2700,SG-WB-05292,INT36,Bardhaman,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2826,SG-BR-02628,INT18,Patna,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2840,SG-UP-02145,INT13,Agra,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2876,SG-RJ-04393,INT29,Udaipur,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2897,SG-RJ-04575,INT31,Kota,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2900,SG-RJ-04548,INT29,Udaipur,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2908,SG-UP-02374,INT16,Kanpur Nagar,2026-11-14,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2935,SG-BR-03656,INT23,Bhagalpur,2026-11-15,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+2953,SG-RJ-04840,INT31,Kota,2026-11-15,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3064,SG-BR-03575,INT23,Bhagalpur,2026-11-15,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3201,SG-BR-03455,INT22,Muzaffarpur,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3215,SG-UP-02164,INT14,Agra,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3217,SG-RJ-03981,INT26,Jaipur,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3265,SG-RJ-04484,INT29,Udaipur,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3268,SG-RJ-04493,INT29,Udaipur,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3314,SG-MH-00623,INT04,,2026-11-16,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3453,SG-MH-00706,INT05,Nashik,2026-11-17,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3457,SG-UP-02134,INT13,Agra,2026-11-17,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3499,SG-UP-02073,INT14,Agra,2026-11-17,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3553,SG-MH-00599,INT04,Nagpur,2026-11-17,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3581,SG-RJ-03857,INT25,Jaipur,2026-11-18,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3634,SG-MH-00801,INT06,Nashik,2026-11-18,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3757,SG-UP-01877,INT11,Varanasi,2026-11-18,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3766,SG-RJ-04437,INT29,,2026-11-18,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3770,SG-BR-02844,INT18,Patna,2026-11-18,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3874,SG-UP-01984,INT14,Agra,2026-11-19,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+3975,SG-RJ-04229,INT27,Jodhpur,2026-11-19,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4025,SG-RJ-03916,INT25,Jaipur,2026-11-20,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4081,SG-WB-05648,INT40,Murshidabad,2026-11-20,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4186,SG-RJ-04354,INT29,Udaipur,2026-11-20,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4190,SG-RJ-04067,INT27,Jodhpur,2026-11-20,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4340,SG-RJ-04379,INT30,Udaipur,2026-11-21,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4397,SG-UP-01323,INT10,Lucknow,2026-11-21,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4400,SG-RJ-04555,INT30,Udaipur,2026-11-21,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4567,SG-WB-05616,INT38,Darjeeling,2026-11-22,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4573,SG-RJ-04384,INT29,Udaipur,2026-11-22,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4651,SG-RJ-04369,INT30,Udaipur,2026-11-23,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4724,SG-BR-03379,INT22,Muzaffarpur,2026-11-23,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4852,SG-UP-01704,INT12,Xyz,2026-11-23,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4872,SG-MH-01282,INT08,Thane,2026-11-24,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4917,SG-UP-01320,INT10,Lucknow,2026-11-24,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4962,SG-BR-03679,INT24,Bhagalpur,2026-11-24,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+4970,SG-UP-02255,INT13,Agra,2026-11-24,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5051,SG-RJ-04835,INT31,Kota,2026-11-24,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5089,SG-BR-03685,INT23,Bhagalpur,2026-11-25,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5091,SG-RJ-04571,INT29,Udaipur,2026-11-25,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5255,SG-RJ-04486,INT29,Udaipur,2026-11-25,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5313,SG-WB-05537,INT37,Darjeeling,2026-11-26,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5454,SG-MH-00466,INT03,Nagpur,2026-11-26,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5465,SG-RJ-04275,INT27,Jodhpur,2026-11-26,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5492,SG-MH-00158,INT02,Pune,2026-11-26,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5515,SG-WB-05526,INT38,Darjeeling,2026-11-27,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5837,SG-RJ-04375,INT29,Udaipur,2026-11-28,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5858,SG-BR-03238,INT21,Muzaffarpur,2026-11-28,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+5866,SG-BR-03649,INT24,Bhagalpur,2026-11-28,R06,Uniqueness,Critical,Exact duplicate submission (re-upload)
+331,SG-WB-05318,INT36,Bardhaman,2026-11-03,R07,Uniqueness,Critical,Same response ID reused with different answers
+434,SG-UP-02148,INT14,Agra,2026-11-03,R07,Uniqueness,Critical,Same response ID reused with different answers
+601,SG-RJ-04867,INT31,Kota,2026-11-04,R07,Uniqueness,Critical,Same response ID reused with different answers
+803,SG-MH-00559,INT03,Nagpur,2026-11-05,R07,Uniqueness,Critical,Same response ID reused with different answers
+1149,SG-BR-03526,INT24,Bhagalpur,2026-11-07,R07,Uniqueness,Critical,Same response ID reused with different answers
+1198,SG-RJ-04778,INT32,Kota,2026-11-07,R07,Uniqueness,Critical,Same response ID reused with different answers
+1326,SG-RJ-03928,INT26,Jaipur,2026-11-07,R07,Uniqueness,Critical,Same response ID reused with different answers
+1437,SG-RJ-04186,INT28,Jodhpur,2026-11-08,R07,Uniqueness,Critical,Same response ID reused with different answers
+1687,SG-MH-00456,INT03,Nagpur,2026-11-09,R07,Uniqueness,Critical,Same response ID reused with different answers
+1824,SG-BR-03457,INT22,Muzaffarpur,2026-11-10,R07,Uniqueness,Critical,Same response ID reused with different answers
+1899,SG-UP-01645,INT12,Varanasi,2026-11-10,R07,Uniqueness,Critical,Same response ID reused with different answers
+2099,SG-UP-02441,INT16,Kanpur Nagar,2026-11-11,R07,Uniqueness,Critical,Same response ID reused with different answers
+2145,SG-RJ-04301,INT30,Udaipur,2026-11-11,R07,Uniqueness,Critical,Same response ID reused with different answers
+2482,SG-MH-00573,INT04,Nagpur,2026-11-13,R07,Uniqueness,Critical,Same response ID reused with different answers
+2532,SG-MH-00771,INT06,Nashik,2026-11-13,R07,Uniqueness,Critical,Same response ID reused with different answers
+2809,SG-WB-05034,INT33,Kolkata,2026-11-14,R07,Uniqueness,Critical,Same response ID reused with different answers
+3421,SG-MH-01209,INT08,Thane,2026-11-17,R07,Uniqueness,Critical,Same response ID reused with different answers
+3514,SG-RJ-04025,INT26,Jaipur,2026-11-17,R07,Uniqueness,Critical,Same response ID reused with different answers
+3524,SG-UP-01827,INT12,Varanasi,2026-11-17,R07,Uniqueness,Critical,Same response ID reused with different answers
+3816,SG-MH-01279,INT07,Thane,2026-11-19,R07,Uniqueness,Critical,Same response ID reused with different answers
+4364,SG-BR-03205,INT21,Muzaffarpur,2026-11-21,R07,Uniqueness,Critical,Same response ID reused with different answers
+4438,SG-UP-01752,INT11,Varanasi,2026-11-21,R07,Uniqueness,Critical,Same response ID reused with different answers
+4594,SG-BR-03648,INT23,Bhagalpur,2026-11-22,R07,Uniqueness,Critical,Same response ID reused with different answers
+4605,SG-RJ-04209,INT28,Jodhpur,2026-11-22,R07,Uniqueness,Critical,Same response ID reused with different answers
+5128,SG-RJ-03991,INT26,Jaipur,2026-11-25,R07,Uniqueness,Critical,Same response ID reused with different answers
+5505,SG-UP-02444,INT15,Kanpur Nagar,2026-11-26,R07,Uniqueness,Critical,Same response ID reused with different answers
+5571,SG-BR-02676,INT17,Patna,2026-11-27,R07,Uniqueness,Critical,Same response ID reused with different answers
+5598,SG-BR-03260,INT21,Muzaffarpur,2026-11-27,R07,Uniqueness,Critical,Same response ID reused with different answers
+5907,SG-BR-03353,INT22,Muzaffarpur,2026-11-28,R07,Uniqueness,Critical,Same response ID reused with different answers
+39,SG-UP-01911,INT11,Varanasi,2026-11-02,R08,Consistency,Critical,Consent not given - cannot be used
+47,SG-WB-05614,INT38,Darjeeling,2026-11-02,R08,Consistency,Critical,Consent not given - cannot be used
+87,SG-BR-02712,INT17,Patna,2026-11-02,R08,Consistency,Critical,Consent not given - cannot be used
+243,SG-BR-03586,INT23,Bhagalpur,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+297,SG-RJ-04016,INT25,Jaipur,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+303,SG-UP-02078,INT14,Agra,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+322,SG-BR-03368,INT21,Muzaffarpur,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+346,SG-MH-00854,INT06,Nashik,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+360,SG-UP-02369,INT15,Kanpur Nagar,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+370,SG-WB-04952,INT33,Kolkata,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+401,SG-MH-00210,INT01,Pune,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+412,SG-UP-02357,INT16,Kanpur Nagar,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+431,SG-UP-02072,INT14,Agra,2026-11-03,R08,Consistency,Critical,Consent not given - cannot be used
+471,SG-RJ-04444,INT29,Udaipur,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+544,SG-RJ-04458,INT30,Udaipur,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+565,SG-WB-05233,INT36,Bardhaman,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+576,SG-BR-02599,INT17,Patna,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+605,SG-RJ-03769,INT26,Jaipur,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+619,SG-BR-02624,INT18,Patna,2026-11-04,R08,Consistency,Critical,Consent not given - cannot be used
+667,SG-BR-03244,INT21,Muzaffarpur,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+670,SG-MH-00635,INT03,Nagpur,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+683,SG-MH-00894,INT06,Nashik,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+695,SG-RJ-03779,INT26,Jaipur,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+761,SG-MH-01043,INT08,Thane,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+769,SG-WB-05293,INT35,Bardhaman,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+782,SG-UP-01486,INT10,Lucknow,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+822,SG-MH-01182,INT07,Thane,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+861,SG-MH-01246,INT08,Thane,2026-11-05,R08,Consistency,Critical,Consent not given - cannot be used
+920,SG-WB-05271,INT36,Bardhaman,2026-11-06,R08,Consistency,Critical,Consent not given - cannot be used
+944,SG-UP-02047,INT14,Agra,2026-11-06,R08,Consistency,Critical,Consent not given - cannot be used
+1011,SG-UP-01496,INT10,Lucknow,2026-11-06,R08,Consistency,Critical,Consent not given - cannot be used
+1018,SG-UP-01718,INT12,Varanasi,2026-11-06,R08,Consistency,Critical,Consent not given - cannot be used
+1026,SG-MH-00969,INT06,Nashik,2026-11-06,R08,Consistency,Critical,Consent not given - cannot be used
+1161,SG-BR-02655,INT18,Patna,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1162,SG-MH-01192,INT08,Thane,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1169,SG-MH-00607,INT03,Nagpur,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1206,SG-RJ-04580,INT32,Kota,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1207,SG-RJ-04580,INT32,Kota,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1212,SG-MH-00532,INT03,Nagpur,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1220,SG-MH-00031,INT02,Pune,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1241,SG-RJ-03960,INT25,Jaipur,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1286,SG-BR-03605,INT23,Bhagalpur,2026-11-07,R08,Consistency,Critical,Consent not given - cannot be used
+1331,SG-BR-02603,INT18,Patna,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1433,SG-UP-01619,INT10,Lucknow,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1455,SG-UP-01457,INT09,Lucknow,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1482,SG-UP-02099,INT14,Agra,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1498,SG-MH-00966,INT05,Nashik,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1499,SG-MH-00517,INT03,Nagpur,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1513,SG-WB-05091,INT33,Kolkata,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1537,SG-MH-01242,INT08,Thane,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1552,SG-BR-03187,INT22,Muzaffarpur,2026-11-08,R08,Consistency,Critical,Consent not given - cannot be used
+1618,SG-WB-05508,INT37,Darjeeling,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1620,SG-BR-03418,INT21,Muzaffarpur,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1677,SG-BR-02768,INT17,Patna,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1685,SG-WB-05163,INT33,Kolkata,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1698,SG-UP-02413,INT16,Kanpur Nagar,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1716,SG-BR-03322,INT21,Muzaffarpur,2026-11-09,R08,Consistency,Critical,Consent not given - cannot be used
+1784,SG-RJ-04556,INT30,Udaipur,2026-11-10,R08,Consistency,Critical,Consent not given - cannot be used
+1812,SG-MH-00811,INT06,Nashik,2026-11-10,R08,Consistency,Critical,Consent not given - cannot be used
+1820,SG-WB-05097,INT34,Kolkata,2026-11-10,R08,Consistency,Critical,Consent not given - cannot be used
+1886,SG-RJ-04047,INT25,Jaipur,2026-11-10,R08,Consistency,Critical,Consent not given - cannot be used
+1974,SG-MH-00830,INT06,Nashik,2026-11-10,R08,Consistency,Critical,Consent not given - cannot be used
+1994,SG-RJ-04480,INT30,Udaipur,2026-11-11,R08,Consistency,Critical,Consent not given - cannot be used
+2036,SG-UP-02336,INT15,Kanpur Nagar,2026-11-11,R08,Consistency,Critical,Consent not given - cannot be used
+2122,SG-MH-00659,INT05,Nashik,2026-11-11,R08,Consistency,Critical,Consent not given - cannot be used
+2210,SG-MH-01097,INT07,Thane,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2243,SG-UP-02030,INT14,Agra,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2246,SG-UP-02519,INT16,Kanpur Nagar,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2282,SG-WB-04947,INT34,Kolkata,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2288,SG-UP-02536,INT15,Kanpur Nagar,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2314,SG-MH-01306,INT07,Thane,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2401,SG-MH-01264,INT07,Thane,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2404,SG-RJ-04297,INT30,Udaipur,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2428,SG-UP-02417,INT15,Kanpur Nagar,2026-11-12,R08,Consistency,Critical,Consent not given - cannot be used
+2570,SG-MH-00716,INT05,Nashik,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2582,SG-MH-01226,INT07,Thane,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2590,SG-RJ-03827,INT26,Jaipur,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2619,SG-MH-00996,INT07,Thane,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2635,SG-UP-01755,INT11,Varanasi,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2639,SG-RJ-04905,INT31,Kota,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2647,SG-MH-00278,INT01,Pune,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2653,SG-MH-00994,INT07,Thane,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2655,SG-MH-01067,INT07,Thane,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2669,SG-RJ-04734,INT31,Kota,2026-11-13,R08,Consistency,Critical,Consent not given - cannot be used
+2698,SG-MH-00586,INT04,Nagpur,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2701,SG-MH-00361,INT03,Nagpur,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2711,SG-UP-01500,INT10,Lucknow,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2721,SG-WB-05602,INT38,Darjeeling,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2780,SG-RJ-03818,INT25,Jaipur,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2805,SG-WB-05531,INT37,Darjeeling,2026-11-14,R08,Consistency,Critical,Consent not given - cannot be used
+2929,SG-RJ-04543,INT29,Udaipur,2026-11-15,R08,Consistency,Critical,Consent not given - cannot be used
+3028,SG-BR-03259,INT21,Muzaffarpur,2026-11-15,R08,Consistency,Critical,Consent not given - cannot be used
+3088,SG-BR-02645,INT17,Patna,2026-11-15,R08,Consistency,Critical,Consent not given - cannot be used
+3125,SG-UP-01833,INT12,Varanasi,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3189,SG-BR-02616,INT17,Patna,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3193,SG-BR-02970,INT19,Gaya,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3198,SG-RJ-04223,INT27,Jodhpur,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3219,SG-RJ-03770,INT25,Jaipur,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3242,SG-BR-03703,INT24,Bhagalpur,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3260,SG-RJ-04413,INT29,Udaipur,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3287,SG-BR-03283,INT22,Muzaffarpur,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3295,SG-WB-05720,INT40,Murshidabad,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3330,SG-WB-05300,INT35,Bardhaman,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3334,SG-RJ-04904,INT32,Kota,2026-11-16,R08,Consistency,Critical,Consent not given - cannot be used
+3360,SG-UP-01881,INT12,Varanasi,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3393,SG-UP-02189,INT13,Agra,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3405,SG-UP-01773,INT11,Varanasi,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3489,SG-UP-02447,INT15,Kanpur Nagar,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3536,SG-MH-00041,INT02,Pune,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3547,SG-WB-05103,INT34,Kolkata,2026-11-17,R08,Consistency,Critical,Consent not given - cannot be used
+3582,SG-RJ-03736,INT26,Jaipur,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3604,SG-UP-02003,INT13,Agra,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3658,SG-UP-02200,INT14,Agra,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3679,SG-WB-05650,INT40,Murshidabad,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3690,SG-MH-00923,INT05,Nashik,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3726,SG-UP-02399,INT16,Kanpur Nagar,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3729,SG-UP-02427,INT16,Kanpur Nagar,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3747,SG-UP-01333,INT09,,2026-11-18,R08,Consistency,Critical,Consent not given - cannot be used
+3775,SG-UP-01981,INT14,Agra,2026-11-19,R08,Consistency,Critical,Consent not given - cannot be used
+3840,SG-WB-05768,INT40,Murshidabad,2026-11-19,R08,Consistency,Critical,Consent not given - cannot be used
+3871,SG-UP-01813,INT11,Varanasi,2026-11-19,R08,Consistency,Critical,Consent not given - cannot be used
+3978,SG-RJ-04873,INT31,Kota,2026-11-19,R08,Consistency,Critical,Consent not given - cannot be used
+4027,SG-WB-05404,INT35,Bardhaman,2026-11-20,R08,Consistency,Critical,Consent not given - cannot be used
+4082,SG-RJ-04682,INT31,Kota,2026-11-20,R08,Consistency,Critical,Consent not given - cannot be used
+4089,SG-MH-00733,INT06,Nashik,2026-11-20,R08,Consistency,Critical,Consent not given - cannot be used
+4200,SG-BR-03531,INT24,Bhagalpur,2026-11-20,R08,Consistency,Critical,Consent not given - cannot be used
+4240,SG-MH-01014,INT07,Thane,2026-11-20,R08,Consistency,Critical,Consent not given - cannot be used
+4251,SG-WB-05376,INT35,Bardhaman,2026-11-21,R08,Consistency,Critical,Consent not given - cannot be used
+4276,SG-WB-05445,INT36,Bardhaman,2026-11-21,R08,Consistency,Critical,Consent not given - cannot be used
+4280,SG-UP-01732,INT12,Varanasi,2026-11-21,R08,Consistency,Critical,Consent not given - cannot be used
+4289,SG-RJ-04245,INT27,Jodhpur,2026-11-21,R08,Consistency,Critical,Consent not given - cannot be used
+4344,SG-WB-05497,INT36,Bardhaman,2026-11-21,R08,Consistency,Critical,Consent not given - cannot be used
+4473,SG-BR-03264,INT21,Muzaffarpur,2026-11-22,R08,Consistency,Critical,Consent not given - cannot be used
+4540,SG-MH-00260,INT02,Pune,2026-11-22,R08,Consistency,Critical,Consent not given - cannot be used
+4580,SG-UP-02474,INT15,Kanpur Nagar,2026-11-22,R08,Consistency,Critical,Consent not given - cannot be used
+4645,SG-UP-01722,INT11,Varanasi,2026-11-22,R08,Consistency,Critical,Consent not given - cannot be used
+4715,SG-BR-03192,INT22,Muzaffarpur,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+4756,SG-UP-01874,INT11,Varanasi,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+4814,SG-RJ-03962,INT25,Jaipur,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+4820,SG-UP-02356,INT15,Kanpur Nagar,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+4832,SG-MH-00546,INT04,Nagpur,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+4834,SG-WB-05126,INT33,Kolkata,2026-11-23,R08,Consistency,Critical,Consent not given - cannot be used
+5033,SG-MH-00045,INT02,Pune,2026-11-24,R08,Consistency,Critical,Consent not given - cannot be used
+5054,SG-WB-04975,INT33,Kolkata,2026-11-24,R08,Consistency,Critical,Consent not given - cannot be used
+5067,SG-RJ-04120,INT27,Jodhpur,2026-11-24,R08,Consistency,Critical,Consent not given - cannot be used
+5108,SG-RJ-04730,INT32,Kota,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5133,SG-WB-05780,INT39,Murshidabad,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5140,SG-RJ-04322,INT29,Udaipur,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5207,SG-BR-03713,INT24,Bhagalpur,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5228,SG-WB-05398,INT35,Bardhaman,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5238,SG-RJ-03767,INT26,Jaipur,2026-11-25,R08,Consistency,Critical,Consent not given - cannot be used
+5345,SG-RJ-04750,INT32,Kota,2026-11-26,R08,Consistency,Critical,Consent not given - cannot be used
+5378,SG-MH-00978,INT07,Thane,2026-11-26,R08,Consistency,Critical,Consent not given - cannot be used
+5461,SG-MH-00512,INT04,Nagpur,2026-11-26,R08,Consistency,Critical,Consent not given - cannot be used
+5489,SG-BR-02953,INT20,Gaya,2026-11-26,R08,Consistency,Critical,Consent not given - cannot be used
+5572,SG-WB-05326,INT36,Bardhaman,2026-11-27,R08,Consistency,Critical,Consent not given - cannot be used
+5575,SG-RJ-04346,INT30,Udaipur,2026-11-27,R08,Consistency,Critical,Consent not given - cannot be used
+5613,SG-BR-03533,INT23,Bhagalpur,2026-11-27,R08,Consistency,Critical,Consent not given - cannot be used
+5631,SG-MH-00815,INT06,Nashik,2026-11-27,R08,Consistency,Critical,Consent not given - cannot be used
+5656,SG-RJ-04008,INT25,Jaipur,2026-11-27,R08,Consistency,Critical,Consent not given - cannot be used
+5715,SG-MH-00891,INT05,Nashik,2026-11-28,R08,Consistency,Critical,Consent not given - cannot be used
+5722,SG-RJ-04361,INT29,Udaipur,2026-11-28,R08,Consistency,Critical,Consent not given - cannot be used
+1376,SG-BR-02685,INT17,Mumbai Suburban,2026-11-08,R09,Consistency,Warning,District not recognised after standardisation
+1549,SG-WB-05501,INT36,Mumbai Suburban,2026-11-08,R09,Consistency,Warning,District not recognised after standardisation
+1804,SG-UP-01650,INT11,Mumbai Suburban,2026-11-10,R09,Consistency,Warning,District not recognised after standardisation
+2056,SG-BR-03602,INT24,Xyz,2026-11-11,R09,Consistency,Warning,District not recognised after standardisation
+2115,SG-BR-03310,INT21,Mumbai Suburban,2026-11-11,R09,Consistency,Warning,District not recognised after standardisation
+2138,SG-BR-02773,INT17,Mumbai Suburban,2026-11-11,R09,Consistency,Warning,District not recognised after standardisation
+3221,SG-MH-00428,INT04,Mumbai Suburban,2026-11-16,R09,Consistency,Warning,District not recognised after standardisation
+3414,SG-MH-00059,INT02,Mumbai Suburban,2026-11-17,R09,Consistency,Warning,District not recognised after standardisation
+3566,SG-UP-02182,INT13,Xyz,2026-11-17,R09,Consistency,Warning,District not recognised after standardisation
+3780,SG-UP-01649,INT12,Mumbai Suburban,2026-11-19,R09,Consistency,Warning,District not recognised after standardisation
+4851,SG-UP-01704,INT12,Xyz,2026-11-23,R09,Consistency,Warning,District not recognised after standardisation
+4852,SG-UP-01704,INT12,Xyz,2026-11-23,R09,Consistency,Warning,District not recognised after standardisation
+5195,SG-WB-05115,INT33,Xyz,2026-11-25,R09,Consistency,Warning,District not recognised after standardisation
+5456,SG-MH-01116,INT07,Test,2026-11-26,R09,Consistency,Warning,District not recognised after standardisation
+5786,SG-RJ-04915,INT32,Xyz,2026-11-28,R09,Consistency,Warning,District not recognised after standardisation
+5913,SG-WB-05038,INT33,Xyz,2026-11-28,R09,Consistency,Warning,District not recognised after standardisation
+5922,SG-MH-00819,INT06,Nashik,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5923,SG-MH-01095,INT08,Thane,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5924,SG-UP-01344,INT10,Lucknow,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5925,SG-UP-01392,INT09,Lucknow,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5926,SG-UP-01941,INT11,Varanasi,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5927,SG-UP-02523,INT15,Kanpur Nagar,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5928,SG-BR-02617,INT18,Patna,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5929,SG-BR-02634,INT18,Patna,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5930,SG-BR-02643,INT18,Patna,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5931,SG-BR-02895,INT17,Patna,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5932,SG-RJ-04015,INT25,Jaipur,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5933,SG-RJ-04360,INT30,Udaipur,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5934,SG-RJ-04737,INT31,Kota,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5935,SG-RJ-04758,INT31,Kota,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5936,SG-WB-05193,INT33,Kolkata,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+5937,SG-WB-05410,INT36,Bardhaman,2026-12-20,R10,Timeliness,Critical,Interview date outside survey period / in future
+229,SG-WB-05104,INT33,Kolkata,2026-11-03,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+334,SG-WB-05173,INT33,Kolkata,2026-11-03,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+414,SG-WB-05080,INT33,Kolkata,2026-11-03,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+521,SG-WB-05145,INT33,Kolkata,2026-11-04,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+645,SG-WB-05061,INT33,Kolkata,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+647,SG-MH-01166,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+656,SG-MH-01132,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+668,SG-WB-05149,INT33,Kolkata,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+679,SG-MH-01215,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+700,SG-MH-01080,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+714,SG-MH-01104,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+744,SG-MH-01029,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+755,SG-MH-01275,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+799,SG-MH-01044,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+805,SG-MH-01263,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+817,SG-MH-01052,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+820,SG-MH-01222,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+822,SG-MH-01182,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+847,SG-MH-01102,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+865,SG-MH-01290,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+876,SG-MH-01149,INT07,Thane,2026-11-05,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+918,SG-MH-01154,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+939,SG-MH-01180,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+943,SG-WB-05003,INT33,Kolkata,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+961,SG-MH-01094,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+964,SG-MH-01039,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+978,SG-MH-01261,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+988,SG-MH-01148,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1002,SG-MH-01280,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1005,SG-MH-01001,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1015,SG-MH-01131,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1016,SG-MH-01002,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1046,SG-MH-01036,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1048,SG-MH-01217,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1065,SG-MH-01026,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1071,SG-MH-01121,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1072,SG-MH-01208,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1101,SG-MH-01022,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1122,SG-MH-01297,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1128,SG-MH-00990,INT07,Thane,2026-11-06,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+1355,SG-WB-04934,INT33,Kolkata,2026-11-08,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2202,SG-MH-00975,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2216,SG-MH-01062,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2223,SG-MH-01112,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2245,SG-MH-01109,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2250,SG-MH-01012,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2253,SG-MH-01051,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2255,SG-MH-00986,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2264,SG-WB-05200,INT33,Kolkata,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2270,SG-MH-01038,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2276,SG-MH-01219,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2284,SG-MH-01291,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2311,SG-MH-01000,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2314,SG-MH-01306,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2362,SG-MH-00987,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2368,SG-MH-01278,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2374,SG-MH-01310,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2394,SG-MH-01240,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2401,SG-MH-01264,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2409,SG-MH-01003,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2420,SG-MH-01115,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2437,SG-MH-01056,INT07,Thane,2026-11-12,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2471,SG-MH-01021,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2477,SG-MH-01258,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2502,SG-MH-01316,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2503,SG-MH-01172,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2505,SG-MH-01155,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2513,SG-MH-01084,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2542,SG-MH-01244,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2546,SG-MH-01193,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2550,SG-MH-01098,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2557,SG-MH-01135,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2562,SG-MH-01009,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2573,SG-MH-01041,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2582,SG-MH-01226,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2592,SG-MH-01122,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2597,SG-MH-01150,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2600,SG-MH-01295,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2603,SG-MH-01267,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2610,SG-MH-00991,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2613,SG-MH-01197,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2616,SG-MH-01040,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2619,SG-MH-00996,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2623,SG-MH-01245,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2631,SG-MH-01049,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2670,SG-MH-01031,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2678,SG-MH-01229,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2680,SG-MH-01227,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2690,SG-MH-00988,INT07,Thane,2026-11-13,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2696,SG-WB-04926,INT33,Kolkata,2026-11-14,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2808,SG-WB-05034,INT33,Kolkata,2026-11-14,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+2809,SG-WB-05034,INT33,Kolkata,2026-11-14,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3208,SG-WB-05209,INT33,Kolkata,2026-11-16,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3254,SG-WB-05031,INT33,Kolkata,2026-11-16,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3363,SG-WB-05168,INT33,Kolkata,2026-11-17,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3549,SG-WB-04997,INT33,Kolkata,2026-11-17,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3763,SG-WB-04930,INT33,Kolkata,2026-11-18,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3790,SG-MH-01216,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3795,SG-MH-01061,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3799,SG-MH-01266,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3806,SG-MH-01011,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3812,SG-MH-01070,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3815,SG-MH-01279,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3816,SG-MH-01279,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3819,SG-MH-01032,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3823,SG-MH-01110,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3831,SG-WB-05074,INT33,Kolkata,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3838,SG-MH-01091,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3839,SG-MH-01206,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3851,SG-MH-01077,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3853,SG-MH-01015,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3880,SG-MH-01289,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3881,SG-MH-01168,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3888,SG-MH-01076,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3900,SG-MH-00995,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3918,SG-MH-01311,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3935,SG-MH-01203,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3944,SG-MH-01129,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3947,SG-MH-01004,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+3949,SG-MH-01090,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4004,SG-MH-01108,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4012,SG-MH-01128,INT07,Thane,2026-11-19,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4021,SG-MH-01069,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4026,SG-MH-01096,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4033,SG-MH-01025,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4036,SG-MH-01017,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4042,SG-MH-01307,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4050,SG-MH-01281,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4054,SG-MH-01020,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4058,SG-MH-01273,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4084,SG-MH-01220,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4092,SG-MH-01053,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4104,SG-MH-01114,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4106,SG-MH-01034,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4110,SG-MH-01238,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4111,SG-MH-01292,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4113,SG-MH-01013,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4128,SG-MH-01202,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4133,SG-MH-01143,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4162,SG-MH-01270,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4208,SG-MH-01059,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4214,SG-MH-01147,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4240,SG-MH-01014,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4241,SG-MH-01181,INT07,Thane,2026-11-20,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4331,SG-WB-05066,INT33,Kolkata,2026-11-21,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+4434,SG-WB-04973,INT33,Kolkata,2026-11-21,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5295,SG-MH-00979,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5314,SG-MH-01296,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5326,SG-WB-05049,INT33,Kolkata,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5327,SG-MH-01199,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5341,SG-MH-01005,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5372,SG-MH-01308,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5378,SG-MH-00978,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5380,SG-MH-01078,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5381,SG-MH-01137,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5388,SG-MH-01184,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5396,SG-MH-01283,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5414,SG-MH-01027,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5421,SG-MH-01224,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5456,SG-MH-01116,INT07,Test,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5458,SG-MH-01174,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5467,SG-MH-01074,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5477,SG-MH-01113,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5480,SG-WB-05030,INT33,Kolkata,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5502,SG-MH-01277,INT07,Thane,2026-11-26,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5512,SG-WB-04943,INT33,Kolkata,2026-11-27,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5605,SG-WB-05035,INT33,Kolkata,2026-11-27,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+5727,SG-WB-04994,INT33,Kolkata,2026-11-28,R11,Integrity,Warning,Interview shorter than 5 min (rushed)
+9,SG-WB-05227,INT35,Bardhaman,2026-11-02,R12,Integrity,Warning,Interview longer than 60 min
+78,SG-WB-05006,INT34,Kolkata,2026-11-02,R12,Integrity,Warning,Interview longer than 60 min
+130,SG-BR-03632,INT23,Bhagalpur,2026-11-02,R12,Integrity,Warning,Interview longer than 60 min
+371,SG-UP-01421,INT10,Lucknow,2026-11-03,R12,Integrity,Warning,Interview longer than 60 min
+421,SG-RJ-04824,INT31,Kota,2026-11-03,R12,Integrity,Warning,Interview longer than 60 min
+622,SG-UP-02513,INT15,Kanpur Nagar,2026-11-05,R12,Integrity,Warning,Interview longer than 60 min
+1079,SG-MH-00554,INT04,Nagpur,2026-11-06,R12,Integrity,Warning,Interview longer than 60 min
+1419,SG-RJ-03772,INT26,Jaipur,2026-11-08,R12,Integrity,Warning,Interview longer than 60 min
+1963,SG-BR-02772,INT18,Patna,2026-11-10,R12,Integrity,Warning,Interview longer than 60 min
+1966,SG-WB-05246,INT36,Bardhaman,2026-11-10,R12,Integrity,Warning,Interview longer than 60 min
+2669,SG-RJ-04734,INT31,Kota,2026-11-13,R12,Integrity,Warning,Interview longer than 60 min
+2887,SG-BR-03417,INT22,Muzaffarpur,2026-11-14,R12,Integrity,Warning,Interview longer than 60 min
+2985,SG-WB-05160,INT33,Kolkata,2026-11-15,R12,Integrity,Warning,Interview longer than 60 min
+3287,SG-BR-03283,INT22,Muzaffarpur,2026-11-16,R12,Integrity,Warning,Interview longer than 60 min
+3854,SG-BR-03193,INT22,Muzaffarpur,2026-11-19,R12,Integrity,Warning,Interview longer than 60 min
+4013,SG-RJ-04863,INT31,Kota,2026-11-19,R12,Integrity,Warning,Interview longer than 60 min
+4154,SG-MH-01133,INT07,Thane,2026-11-20,R12,Integrity,Warning,Interview longer than 60 min
+4161,SG-MH-00645,INT05,Nashik,2026-11-20,R12,Integrity,Warning,Interview longer than 60 min
+4204,SG-RJ-03979,INT26,Jaipur,2026-11-20,R12,Integrity,Warning,Interview longer than 60 min
+5253,SG-RJ-04486,INT29,Udaipur,2026-11-25,R12,Integrity,Warning,Interview longer than 60 min
+5255,SG-RJ-04486,INT29,Udaipur,2026-11-25,R12,Integrity,Warning,Interview longer than 60 min
+5355,SG-RJ-03947,INT26,Jaipur,2026-11-26,R12,Integrity,Warning,Interview longer than 60 min
+5816,SG-BR-03666,INT24,Bhagalpur,2026-11-28,R12,Integrity,Warning,Interview longer than 60 min
+8,SG-UP-02445,INT15,Kanpur Nagar,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+76,SG-UP-01837,INT12,Varanasi,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+79,SG-RJ-04855,INT31,Kota,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+142,SG-RJ-03804,INT25,Jaipur,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+145,SG-BR-03401,INT21,Muzaffarpur,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+192,SG-UP-02394,INT15,Kanpur Nagar,2026-11-02,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+248,SG-BR-02979,INT20,Gaya,2026-11-03,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+250,SG-WB-05055,INT33,Kolkata,2026-11-03,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+312,SG-MH-00925,INT06,Nashik,2026-11-03,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+455,SG-BR-02639,INT17,Patna,2026-11-04,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+503,SG-RJ-04317,INT30,Udaipur,2026-11-04,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+550,SG-UP-01418,INT09,Lucknow,2026-11-04,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+578,SG-UP-02151,INT14,Agra,2026-11-04,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+610,SG-MH-00848,INT06,Nashik,2026-11-04,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+656,SG-MH-01132,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+665,SG-MH-01141,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+670,SG-MH-00635,INT03,Nagpur,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+679,SG-MH-01215,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+681,SG-MH-00983,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+697,SG-MH-01169,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+699,SG-MH-01169,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+714,SG-MH-01104,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+722,SG-MH-01225,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+732,SG-WB-05272,INT36,Bardhaman,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+737,SG-MH-00399,INT03,Nagpur,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+745,SG-UP-02598,INT15,Kanpur Nagar,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+764,SG-MH-01088,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+768,SG-MH-01124,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+788,SG-MH-01300,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+799,SG-MH-01044,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+812,SG-WB-05499,INT36,Bardhaman,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+817,SG-MH-01052,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+822,SG-MH-01182,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+847,SG-MH-01102,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+857,SG-MH-00985,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+865,SG-MH-01290,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+872,SG-MH-00998,INT07,Thane,2026-11-05,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+890,SG-MH-01171,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+897,SG-MH-01247,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+927,SG-MH-01218,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+939,SG-MH-01180,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+956,SG-UP-01622,INT10,Lucknow,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+961,SG-MH-01094,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+976,SG-MH-01249,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+978,SG-MH-01261,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+988,SG-MH-01148,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1005,SG-MH-01001,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1015,SG-MH-01131,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1016,SG-MH-01002,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1065,SG-MH-01026,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1071,SG-MH-01121,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1078,SG-MH-01186,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1092,SG-MH-00578,INT03,Nagpur,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1111,SG-MH-01055,INT07,Thane,2026-11-06,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1140,SG-UP-01699,INT12,Varanasi,2026-11-07,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1180,SG-RJ-04373,INT30,Udaipur,2026-11-07,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1200,SG-MH-01162,INT08,Thane,2026-11-07,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1241,SG-RJ-03960,INT25,Jaipur,2026-11-07,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1267,SG-MH-00344,INT04,Nagpur,2026-11-07,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1332,SG-UP-01688,INT12,Varanasi,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1340,SG-UP-02353,INT15,Kanpur Nagar,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1367,SG-MH-00144,INT02,Pune,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1392,SG-UP-01604,INT09,Lucknow,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1422,SG-WB-05701,INT39,Murshidabad,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1433,SG-UP-01619,INT10,Lucknow,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1478,SG-RJ-04864,INT32,Kota,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1492,SG-BR-03627,INT24,Bhagalpur,2026-11-08,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1591,SG-BR-03318,INT21,Muzaffarpur,2026-11-09,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1607,SG-MH-00022,INT01,Pune,2026-11-09,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1639,SG-RJ-04657,INT31,Kota,2026-11-09,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1665,SG-WB-05622,INT38,Darjeeling,2026-11-09,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1767,SG-WB-04927,INT33,Kolkata,2026-11-09,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1772,SG-RJ-04174,INT27,Jodhpur,2026-11-10,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1894,SG-UP-01330,INT10,Lucknow,2026-11-10,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1949,SG-MH-00715,INT05,Nashik,2026-11-10,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1972,SG-WB-04978,INT33,Kolkata,2026-11-10,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+1998,SG-WB-05351,INT36,Bardhaman,2026-11-11,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2050,SG-MH-00459,INT03,Nagpur,2026-11-11,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2140,SG-UP-01538,INT09,Lucknow,2026-11-11,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2176,SG-RJ-04402,INT29,,2026-11-11,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2194,SG-RJ-04902,INT31,Kota,2026-11-11,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2210,SG-MH-01097,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2223,SG-MH-01112,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2225,SG-MH-01233,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2250,SG-MH-01012,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2253,SG-MH-01051,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2255,SG-MH-00986,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2261,SG-UP-02146,INT13,Agra,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2270,SG-MH-01038,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2279,SG-MH-01134,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2282,SG-WB-04947,INT34,Kolkata,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2284,SG-MH-01291,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2292,SG-MH-01126,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2299,SG-MH-01130,INT07,,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2308,SG-MH-01125,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2311,SG-MH-01000,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2314,SG-MH-01306,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2325,SG-UP-02038,INT14,Agra,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2362,SG-MH-00987,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2364,SG-MH-01251,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2368,SG-MH-01278,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2394,SG-MH-01240,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2401,SG-MH-01264,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2402,SG-MH-01152,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2437,SG-MH-01056,INT07,Thane,2026-11-12,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2458,SG-MH-01234,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2465,SG-MH-01205,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2471,SG-MH-01021,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2477,SG-MH-01258,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2502,SG-MH-01316,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2503,SG-MH-01172,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2513,SG-MH-01084,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2518,SG-MH-01231,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2526,SG-MH-01284,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2529,SG-MH-00093,INT01,Pune,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2538,SG-MH-01033,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2550,SG-MH-01098,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2562,SG-MH-01009,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2565,SG-MH-01254,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2573,SG-MH-01041,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2592,SG-MH-01122,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2597,SG-MH-01150,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2603,SG-MH-01267,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2610,SG-MH-00991,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2613,SG-MH-01197,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2616,SG-MH-01040,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2618,SG-MH-01183,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2619,SG-MH-00996,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2623,SG-MH-01245,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2631,SG-MH-01049,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2655,SG-MH-01067,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2678,SG-MH-01229,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2690,SG-MH-00988,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2691,SG-MH-01063,INT07,Thane,2026-11-13,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2696,SG-WB-04926,INT33,Kolkata,2026-11-14,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2731,SG-WB-05595,INT37,Darjeeling,2026-11-14,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2846,SG-MH-00209,INT01,Pune,2026-11-14,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2879,SG-BR-02692,INT18,Patna,2026-11-14,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2911,SG-RJ-04425,INT29,Udaipur,2026-11-14,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+2970,SG-RJ-04399,INT30,Udaipur,2026-11-15,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3000,SG-WB-05206,INT34,Kolkata,2026-11-15,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3024,SG-MH-00400,INT04,Nagpur,2026-11-15,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3115,SG-BR-02774,INT17,Patna,2026-11-15,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3118,SG-BR-02671,INT18,Patna,2026-11-15,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3153,SG-BR-03681,INT23,Bhagalpur,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3161,SG-RJ-04177,INT28,Jodhpur,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3162,SG-UP-02057,INT13,Agra,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3163,SG-RJ-04891,INT31,Kota,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3165,SG-BR-02793,INT18,Patna,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3250,SG-WB-05559,INT38,Darjeeling,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3279,SG-RJ-04544,INT30,Udaipur,2026-11-16,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3401,SG-MH-00593,INT03,Nagpur,2026-11-17,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3410,SG-WB-05302,INT36,Bardhaman,2026-11-17,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3521,SG-BR-03392,INT21,Muzaffarpur,2026-11-17,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3546,SG-MH-00915,INT05,Nashik,2026-11-17,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3578,SG-MH-00141,INT01,Pune,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3642,SG-WB-05521,INT37,Darjeeling,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3668,SG-RJ-04550,INT29,Udaipur,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3683,SG-MH-00311,INT02,Pune,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3725,SG-UP-01363,INT10,Lucknow,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3752,SG-BR-03714,INT23,Bhagalpur,2026-11-18,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3789,SG-BR-03459,INT21,Muzaffarpur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3806,SG-MH-01011,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3812,SG-MH-01070,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3813,SG-MH-01085,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3815,SG-MH-01279,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3817,SG-RJ-03796,INT26,Jaipur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3823,SG-MH-01110,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3829,SG-MH-01235,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3855,SG-UP-01495,INT09,Lucknow,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3873,SG-UP-01984,INT14,Agra,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3874,SG-UP-01984,INT14,Agra,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3881,SG-MH-01168,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3882,SG-MH-01073,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3910,SG-MH-01248,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3926,SG-MH-01236,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3932,SG-MH-01136,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3935,SG-MH-01203,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3939,SG-BR-03505,INT24,Bhagalpur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3944,SG-MH-01129,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3947,SG-MH-01004,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3955,SG-RJ-04368,INT29,Udaipur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3957,SG-MH-01303,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3966,SG-MH-00409,INT03,Nagpur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3970,SG-MH-01024,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+3972,SG-MH-01253,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4003,SG-MH-01064,INT07,,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4004,SG-MH-01108,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4005,SG-MH-01081,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4006,SG-MH-00976,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4010,SG-BR-03237,INT22,Muzaffarpur,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4012,SG-MH-01128,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4016,SG-MH-01139,INT07,Thane,2026-11-19,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4021,SG-MH-01069,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4024,SG-RJ-03916,INT25,Jaipur,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4025,SG-RJ-03916,INT25,Jaipur,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4026,SG-MH-01096,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4036,SG-MH-01017,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4050,SG-MH-01281,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4074,SG-UP-02580,INT15,Kanpur Nagar,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4084,SG-MH-01220,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4092,SG-MH-01053,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4095,SG-MH-01057,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4104,SG-MH-01114,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4110,SG-MH-01238,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4111,SG-MH-01292,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4113,SG-MH-01013,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4130,SG-MH-00982,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4154,SG-MH-01133,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4162,SG-MH-01270,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4189,SG-RJ-04067,INT27,Jodhpur,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4190,SG-RJ-04067,INT27,Jodhpur,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4208,SG-MH-01059,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4210,SG-MH-01019,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4214,SG-MH-01147,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4226,SG-MH-01196,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4240,SG-MH-01014,INT07,Thane,2026-11-20,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4296,SG-MH-00478,INT04,Nagpur,2026-11-21,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4455,SG-BR-02751,INT18,Patna,2026-11-22,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4528,SG-MH-00560,INT03,Nagpur,2026-11-22,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4539,SG-MH-00321,INT02,Pune,2026-11-22,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4678,SG-BR-03081,INT19,Gaya,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4703,SG-UP-02554,INT16,Kanpur Nagar,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4704,SG-UP-01375,INT10,Lucknow,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4720,SG-UP-02561,INT16,Kanpur Nagar,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4757,SG-RJ-03775,INT26,Jaipur,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4761,SG-UP-01719,INT11,Varanasi,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4806,SG-UP-01935,INT11,Varanasi,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4824,SG-MH-00099,INT02,Pune,2026-11-23,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4903,SG-MH-00066,INT02,Pune,2026-11-24,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4949,SG-WB-05215,INT35,Bardhaman,2026-11-24,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+4957,SG-BR-02942,INT18,Patna,2026-11-24,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5007,SG-UP-02101,INT13,Agra,2026-11-24,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5061,SG-MH-00936,INT06,Nashik,2026-11-24,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5101,SG-WB-05664,INT40,Murshidabad,2026-11-25,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5190,SG-MH-00354,INT03,Nagpur,2026-11-25,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5224,SG-WB-05584,INT37,Darjeeling,2026-11-25,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5306,SG-MH-01144,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5314,SG-MH-01296,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5322,SG-WB-05174,INT34,Kolkata,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5323,SG-MH-01142,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5327,SG-MH-01199,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5330,SG-RJ-04717,INT31,,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5351,SG-MH-01269,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5359,SG-BR-03045,INT20,Gaya,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5372,SG-MH-01308,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5378,SG-MH-00978,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5380,SG-MH-01078,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5381,SG-MH-01137,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5388,SG-MH-01184,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5396,SG-MH-01283,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5414,SG-MH-01027,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5421,SG-MH-01224,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5422,SG-MH-01194,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5433,SG-MH-01198,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5435,SG-MH-01093,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5442,SG-WB-05220,INT35,Bardhaman,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5455,SG-BR-03420,INT21,Muzaffarpur,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5456,SG-MH-01116,INT07,Test,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5458,SG-MH-01174,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5468,SG-MH-01164,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5478,SG-MH-01298,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5497,SG-MH-01274,INT07,Thane,2026-11-26,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5522,SG-UP-02313,INT16,Kanpur Nagar,2026-11-27,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5540,SG-UP-01371,INT09,Lucknow,2026-11-27,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5599,SG-BR-02997,INT19,Gaya,2026-11-27,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5638,SG-MH-00143,INT02,Pune,2026-11-27,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5641,SG-BR-03440,INT22,Muzaffarpur,2026-11-27,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5824,SG-UP-02504,INT16,Kanpur Nagar,2026-11-28,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+5878,SG-RJ-04253,INT27,Jodhpur,2026-11-28,R13,Integrity,Warning,Straight-lining: same answer for every rating question
+197,SG-BR-02871,INT18,Patna,2026-11-02,R14,Integrity,Warning,GPS more than 30 km from assigned district
+216,SG-BR-02701,INT18,Patna,2026-11-03,R14,Integrity,Warning,GPS more than 30 km from assigned district
+264,SG-BR-02846,INT18,Patna,2026-11-03,R14,Integrity,Warning,GPS more than 30 km from assigned district
+301,SG-BR-02607,INT18,Patna,2026-11-03,R14,Integrity,Warning,GPS more than 30 km from assigned district
+561,SG-BR-02767,INT18,Patna,2026-11-04,R14,Integrity,Warning,GPS more than 30 km from assigned district
+620,SG-BR-02820,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+621,SG-BR-02740,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+810,SG-BR-02798,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+879,SG-BR-02867,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+880,SG-BR-02744,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+881,SG-BR-02637,INT18,Patna,2026-11-05,R14,Integrity,Warning,GPS more than 30 km from assigned district
+883,SG-BR-02748,INT18,Patna,2026-11-06,R14,Integrity,Warning,GPS more than 30 km from assigned district
+906,SG-BR-02874,INT18,Patna,2026-11-06,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1130,SG-BR-02663,INT18,Patna,2026-11-06,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1131,SG-BR-02815,INT18,Patna,2026-11-06,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1161,SG-BR-02655,INT18,Patna,2026-11-07,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1329,SG-BR-02674,INT18,Patna,2026-11-07,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1551,SG-BR-02684,INT18,Patna,2026-11-08,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1636,SG-BR-02839,INT18,Patna,2026-11-09,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1710,SG-BR-02714,INT18,Patna,2026-11-09,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1720,SG-BR-02721,INT18,Patna,2026-11-09,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1770,SG-BR-02847,INT18,Patna,2026-11-10,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1904,SG-BR-02770,INT18,Patna,2026-11-10,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1981,SG-BR-02862,INT18,Patna,2026-11-10,R14,Integrity,Warning,GPS more than 30 km from assigned district
+1982,SG-BR-02776,INT18,Patna,2026-11-11,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2327,SG-BR-02907,INT18,Patna,2026-11-12,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2356,SG-BR-02836,INT18,Patna,2026-11-12,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2499,SG-BR-02769,INT18,Patna,2026-11-13,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2796,SG-BR-02948,INT18,Patna,2026-11-14,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2824,SG-BR-02628,INT18,Patna,2026-11-14,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2826,SG-BR-02628,INT18,Patna,2026-11-14,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2875,SG-RJ-04393,INT29,Udaipur,2026-11-14,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2876,SG-RJ-04393,INT29,Udaipur,2026-11-14,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2914,SG-BR-02853,INT18,Patna,2026-11-15,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2915,SG-BR-02683,INT18,Patna,2026-11-15,R14,Integrity,Warning,GPS more than 30 km from assigned district
+2916,SG-BR-02726,INT18,Patna,2026-11-15,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3014,SG-BR-02805,INT18,Patna,2026-11-15,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3017,SG-BR-02752,INT18,Patna,2026-11-15,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3119,SG-BR-02779,INT18,Patna,2026-11-16,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3165,SG-BR-02793,INT18,Patna,2026-11-16,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3192,SG-BR-02797,INT18,Patna,2026-11-16,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3323,SG-BR-02923,INT18,Patna,2026-11-16,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3562,SG-BR-02699,INT18,Patna,2026-11-17,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3599,SG-BR-02845,INT18,Patna,2026-11-18,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3638,SG-BR-02715,INT18,Patna,2026-11-18,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3672,SG-BR-02630,INT18,Patna,2026-11-18,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3772,SG-BR-02741,INT18,Patna,2026-11-19,R14,Integrity,Warning,GPS more than 30 km from assigned district
+3886,SG-BR-02936,INT18,Patna,2026-11-19,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4019,SG-BR-02631,INT18,Patna,2026-11-20,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4171,SG-BR-02742,INT18,Patna,2026-11-20,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4275,SG-BR-02604,INT18,Patna,2026-11-21,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4325,SG-BR-02750,INT18,Patna,2026-11-21,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4391,SG-BR-02811,INT18,Patna,2026-11-21,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4451,SG-BR-02746,INT18,Patna,2026-11-22,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4640,SG-BR-02875,INT18,Patna,2026-11-22,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4855,SG-BR-02843,INT18,Patna,2026-11-23,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4858,SG-BR-02615,INT18,Patna,2026-11-24,R14,Integrity,Warning,GPS more than 30 km from assigned district
+4860,SG-BR-02791,INT18,Patna,2026-11-24,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5004,SG-BR-02760,INT18,Patna,2026-11-24,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5060,SG-BR-02909,INT18,Patna,2026-11-24,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5076,SG-BR-02810,INT18,Patna,2026-11-24,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5141,SG-BR-02625,INT18,Patna,2026-11-25,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5301,SG-BR-02738,INT18,Patna,2026-11-26,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5343,SG-BR-02677,INT18,Patna,2026-11-26,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5649,SG-BR-02735,INT18,Patna,2026-11-27,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5664,SG-BR-02851,INT18,Patna,2026-11-27,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5706,SG-BR-02766,INT18,Patna,2026-11-27,R14,Integrity,Warning,GPS more than 30 km from assigned district
+5928,SG-BR-02617,INT18,Patna,2026-12-20,R14,Integrity,Warning,GPS more than 30 km from assigned district
+216,SG-BR-02701,INT18,Patna,2026-11-03,R15,Integrity,Warning,Interview outside 8:00-21:00
+440,SG-BR-02890,INT18,Patna,2026-11-03,R15,Integrity,Warning,Interview outside 8:00-21:00
+441,SG-BR-02647,INT18,Patna,2026-11-04,R15,Integrity,Warning,Interview outside 8:00-21:00
+619,SG-BR-02624,INT18,Patna,2026-11-04,R15,Integrity,Warning,Interview outside 8:00-21:00
+620,SG-BR-02820,INT18,Patna,2026-11-05,R15,Integrity,Warning,Interview outside 8:00-21:00
+621,SG-BR-02740,INT18,Patna,2026-11-05,R15,Integrity,Warning,Interview outside 8:00-21:00
+879,SG-BR-02867,INT18,Patna,2026-11-05,R15,Integrity,Warning,Interview outside 8:00-21:00
+880,SG-BR-02744,INT18,Patna,2026-11-05,R15,Integrity,Warning,Interview outside 8:00-21:00
+881,SG-BR-02637,INT18,Patna,2026-11-05,R15,Integrity,Warning,Interview outside 8:00-21:00
+1130,SG-BR-02663,INT18,Patna,2026-11-06,R15,Integrity,Warning,Interview outside 8:00-21:00
+1131,SG-BR-02815,INT18,Patna,2026-11-06,R15,Integrity,Warning,Interview outside 8:00-21:00
+1132,SG-BR-02817,INT18,Patna,2026-11-06,R15,Integrity,Warning,Interview outside 8:00-21:00
+1329,SG-BR-02674,INT18,Patna,2026-11-07,R15,Integrity,Warning,Interview outside 8:00-21:00
+1330,SG-BR-02673,INT18,Patna,2026-11-08,R15,Integrity,Warning,Interview outside 8:00-21:00
+1331,SG-BR-02603,INT18,Patna,2026-11-08,R15,Integrity,Warning,Interview outside 8:00-21:00
+1769,SG-BR-02657,INT18,Patna,2026-11-09,R15,Integrity,Warning,Interview outside 8:00-21:00
+1770,SG-BR-02847,INT18,Patna,2026-11-10,R15,Integrity,Warning,Interview outside 8:00-21:00
+1981,SG-BR-02862,INT18,Patna,2026-11-10,R15,Integrity,Warning,Interview outside 8:00-21:00
+1982,SG-BR-02776,INT18,Patna,2026-11-11,R15,Integrity,Warning,Interview outside 8:00-21:00
+2200,SG-BR-02788,INT18,Patna,2026-11-11,R15,Integrity,Warning,Interview outside 8:00-21:00
+2201,SG-BR-02658,INT18,Patna,2026-11-12,R15,Integrity,Warning,Interview outside 8:00-21:00
+2456,SG-BR-02754,INT18,Patna,2026-11-12,R15,Integrity,Warning,Interview outside 8:00-21:00
+2914,SG-BR-02853,INT18,Patna,2026-11-15,R15,Integrity,Warning,Interview outside 8:00-21:00
+2915,SG-BR-02683,INT18,Patna,2026-11-15,R15,Integrity,Warning,Interview outside 8:00-21:00
+2916,SG-BR-02726,INT18,Patna,2026-11-15,R15,Integrity,Warning,Interview outside 8:00-21:00
+3118,SG-BR-02671,INT18,Patna,2026-11-15,R15,Integrity,Warning,Interview outside 8:00-21:00
+3119,SG-BR-02779,INT18,Patna,2026-11-16,R15,Integrity,Warning,Interview outside 8:00-21:00
+3346,SG-BR-02666,INT18,Patna,2026-11-16,R15,Integrity,Warning,Interview outside 8:00-21:00
+3347,SG-BR-02935,INT18,Patna,2026-11-16,R15,Integrity,Warning,Interview outside 8:00-21:00
+3568,SG-BR-02830,INT18,Patna,2026-11-17,R15,Integrity,Warning,Interview outside 8:00-21:00
+3768,SG-BR-02732,INT18,Patna,2026-11-18,R15,Integrity,Warning,Interview outside 8:00-21:00
+3769,SG-BR-02844,INT18,Patna,2026-11-18,R15,Integrity,Warning,Interview outside 8:00-21:00
+3770,SG-BR-02844,INT18,Patna,2026-11-18,R15,Integrity,Warning,Interview outside 8:00-21:00
+3771,SG-BR-02781,INT18,Patna,2026-11-19,R15,Integrity,Warning,Interview outside 8:00-21:00
+3772,SG-BR-02741,INT18,Patna,2026-11-19,R15,Integrity,Warning,Interview outside 8:00-21:00
+3773,SG-BR-02669,INT18,Patna,2026-11-19,R15,Integrity,Warning,Interview outside 8:00-21:00
+3774,SG-BR-02928,INT18,Patna,2026-11-19,R15,Integrity,Warning,Interview outside 8:00-21:00
+4019,SG-BR-02631,INT18,Patna,2026-11-20,R15,Integrity,Warning,Interview outside 8:00-21:00
+4244,SG-BR-02747,INT18,Patna,2026-11-20,R15,Integrity,Warning,Interview outside 8:00-21:00
+4245,SG-BR-02861,INT18,Patna,2026-11-20,R15,Integrity,Warning,Interview outside 8:00-21:00
+4246,SG-BR-02679,INT18,Patna,2026-11-21,R15,Integrity,Warning,Interview outside 8:00-21:00
+4855,SG-BR-02843,INT18,Patna,2026-11-23,R15,Integrity,Warning,Interview outside 8:00-21:00
+4856,SG-BR-02728,INT18,Patna,2026-11-23,R15,Integrity,Warning,Interview outside 8:00-21:00
+4857,SG-BR-02908,INT18,Patna,2026-11-23,R15,Integrity,Warning,Interview outside 8:00-21:00
+4858,SG-BR-02615,INT18,Patna,2026-11-24,R15,Integrity,Warning,Interview outside 8:00-21:00
+5075,SG-BR-02654,INT18,Patna,2026-11-24,R15,Integrity,Warning,Interview outside 8:00-21:00
+5076,SG-BR-02810,INT18,Patna,2026-11-24,R15,Integrity,Warning,Interview outside 8:00-21:00
+5077,SG-BR-02756,INT18,Patna,2026-11-24,R15,Integrity,Warning,Interview outside 8:00-21:00
+5706,SG-BR-02766,INT18,Patna,2026-11-27,R15,Integrity,Warning,Interview outside 8:00-21:00
+5707,SG-BR-02825,INT18,Patna,2026-11-27,R15,Integrity,Warning,Interview outside 8:00-21:00
+5708,SG-BR-02717,INT18,,2026-11-27,R15,Integrity,Warning,Interview outside 8:00-21:00
+5709,SG-BR-02924,INT18,Patna,2026-11-28,R15,Integrity,Warning,Interview outside 8:00-21:00
+5710,SG-BR-02901,INT18,Patna,2026-11-28,R15,Integrity,Warning,Interview outside 8:00-21:00
+626,SG-MH-01287,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+628,SG-MH-01028,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+640,SG-MH-01158,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+647,SG-MH-01166,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+656,SG-MH-01132,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+665,SG-MH-01141,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+678,SG-MH-01255,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+679,SG-MH-01215,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+681,SG-MH-00983,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+697,SG-MH-01169,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+700,SG-MH-01080,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+712,SG-MH-01082,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+714,SG-MH-01104,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+722,SG-MH-01225,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+739,SG-MH-01271,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+744,SG-MH-01029,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+755,SG-MH-01275,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+764,SG-MH-01088,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+768,SG-MH-01124,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+788,SG-MH-01300,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+793,SG-MH-01167,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+799,SG-MH-01044,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+805,SG-MH-01263,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+817,SG-MH-01052,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+820,SG-MH-01222,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+822,SG-MH-01182,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+847,SG-MH-01102,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+857,SG-MH-00985,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+865,SG-MH-01290,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+872,SG-MH-00998,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+876,SG-MH-01149,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+877,SG-MH-01103,INT07,Thane,2026-11-05,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+890,SG-MH-01171,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+897,SG-MH-01247,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+918,SG-MH-01154,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+921,SG-MH-01099,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+927,SG-MH-01218,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+939,SG-MH-01180,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+961,SG-MH-01094,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+964,SG-MH-01039,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+976,SG-MH-01249,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+978,SG-MH-01261,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+988,SG-MH-01148,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1002,SG-MH-01280,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1003,SG-MH-01160,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1005,SG-MH-01001,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1013,SG-MH-01159,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1015,SG-MH-01131,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1016,SG-MH-01002,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1046,SG-MH-01036,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1048,SG-MH-01217,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1065,SG-MH-01026,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1069,SG-MH-01042,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1071,SG-MH-01121,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1072,SG-MH-01208,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1078,SG-MH-01186,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1095,SG-MH-01119,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1101,SG-MH-01022,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1111,SG-MH-01055,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1122,SG-MH-01297,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1124,SG-MH-01006,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1125,SG-MH-01256,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+1128,SG-MH-00990,INT07,Thane,2026-11-06,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2202,SG-MH-00975,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2210,SG-MH-01097,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2216,SG-MH-01062,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2223,SG-MH-01112,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2225,SG-MH-01233,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2245,SG-MH-01109,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2250,SG-MH-01012,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2253,SG-MH-01051,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2255,SG-MH-00986,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2265,SG-MH-01105,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2270,SG-MH-01038,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2276,SG-MH-01219,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2279,SG-MH-01134,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2284,SG-MH-01291,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2292,SG-MH-01126,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2299,SG-MH-01130,INT07,,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2308,SG-MH-01125,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2311,SG-MH-01000,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2314,SG-MH-01306,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2362,SG-MH-00987,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2364,SG-MH-01251,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2368,SG-MH-01278,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2374,SG-MH-01310,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2379,SG-MH-01305,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2394,SG-MH-01240,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2401,SG-MH-01264,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2402,SG-MH-01152,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2407,SG-MH-01228,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2409,SG-MH-01003,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2420,SG-MH-01115,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2437,SG-MH-01056,INT07,Thane,2026-11-12,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2458,SG-MH-01234,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2465,SG-MH-01205,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2467,SG-MH-01157,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2471,SG-MH-01021,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2477,SG-MH-01258,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2484,SG-MH-01151,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2502,SG-MH-01316,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2503,SG-MH-01172,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2505,SG-MH-01155,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2513,SG-MH-01084,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2518,SG-MH-01231,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2526,SG-MH-01284,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2538,SG-MH-01033,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2542,SG-MH-01244,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2546,SG-MH-01193,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2550,SG-MH-01098,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2557,SG-MH-01135,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2562,SG-MH-01009,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2565,SG-MH-01254,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2573,SG-MH-01041,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2582,SG-MH-01226,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2592,SG-MH-01122,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2595,SG-MH-01156,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2597,SG-MH-01150,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2600,SG-MH-01295,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2603,SG-MH-01267,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2610,SG-MH-00991,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2613,SG-MH-01197,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2616,SG-MH-01040,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2618,SG-MH-01183,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2619,SG-MH-00996,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2623,SG-MH-01245,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2631,SG-MH-01049,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2652,SG-MH-01107,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2653,SG-MH-00994,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2655,SG-MH-01067,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2662,SG-MH-01189,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2670,SG-MH-01031,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2676,SG-MH-01161,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2678,SG-MH-01229,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2680,SG-MH-01227,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2690,SG-MH-00988,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+2691,SG-MH-01063,INT07,Thane,2026-11-13,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3790,SG-MH-01216,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3795,SG-MH-01061,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3799,SG-MH-01266,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3806,SG-MH-01011,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3812,SG-MH-01070,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3813,SG-MH-01085,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3815,SG-MH-01279,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3816,SG-MH-01279,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3818,SG-MH-00981,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3819,SG-MH-01032,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3823,SG-MH-01110,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3824,SG-MH-01293,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3829,SG-MH-01235,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3838,SG-MH-01091,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3839,SG-MH-01206,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3851,SG-MH-01077,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3853,SG-MH-01015,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3856,SG-MH-01315,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3872,SG-MH-01262,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3880,SG-MH-01289,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3881,SG-MH-01168,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3882,SG-MH-01073,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3888,SG-MH-01076,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3889,SG-MH-01048,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3892,SG-MH-01075,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3900,SG-MH-00995,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3910,SG-MH-01248,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3918,SG-MH-01311,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3926,SG-MH-01236,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3932,SG-MH-01136,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3935,SG-MH-01203,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3944,SG-MH-01129,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3947,SG-MH-01004,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3949,SG-MH-01090,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3957,SG-MH-01303,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3970,SG-MH-01024,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+3972,SG-MH-01253,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4003,SG-MH-01064,INT07,,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4004,SG-MH-01108,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4005,SG-MH-01081,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4006,SG-MH-00976,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4012,SG-MH-01128,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4016,SG-MH-01139,INT07,Thane,2026-11-19,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4021,SG-MH-01069,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4026,SG-MH-01096,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4033,SG-MH-01025,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4036,SG-MH-01017,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4040,SG-MH-01120,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4042,SG-MH-01307,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4050,SG-MH-01281,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4054,SG-MH-01020,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4058,SG-MH-01273,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4072,SG-MH-01054,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4084,SG-MH-01220,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4092,SG-MH-01053,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4095,SG-MH-01057,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4104,SG-MH-01114,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4106,SG-MH-01034,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4110,SG-MH-01238,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4111,SG-MH-01292,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4113,SG-MH-01013,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4119,SG-MH-01252,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4128,SG-MH-01202,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4130,SG-MH-00982,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4133,SG-MH-01143,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4141,SG-MH-01304,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4154,SG-MH-01133,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4162,SG-MH-01270,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4208,SG-MH-01059,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4210,SG-MH-01019,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4214,SG-MH-01147,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4226,SG-MH-01196,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4237,SG-MH-01068,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4240,SG-MH-01014,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+4241,SG-MH-01181,INT07,Thane,2026-11-20,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5295,SG-MH-00979,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5306,SG-MH-01144,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5314,SG-MH-01296,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5323,SG-MH-01142,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5327,SG-MH-01199,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5341,SG-MH-01005,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5346,SG-MH-01185,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5351,SG-MH-01269,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5372,SG-MH-01308,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5378,SG-MH-00978,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5380,SG-MH-01078,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5381,SG-MH-01137,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5388,SG-MH-01184,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5396,SG-MH-01283,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5401,SG-MH-01276,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5414,SG-MH-01027,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5421,SG-MH-01224,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5422,SG-MH-01194,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5430,SG-MH-01214,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5433,SG-MH-01198,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5435,SG-MH-01093,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5456,SG-MH-01116,INT07,Test,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5458,SG-MH-01174,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5467,SG-MH-01074,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5468,SG-MH-01164,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5477,SG-MH-01113,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5478,SG-MH-01298,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5497,SG-MH-01274,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5502,SG-MH-01277,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day
+5503,SG-MH-01023,INT07,Thane,2026-11-26,R16,Integrity,Warning,Interviewer did > 20 interviews that day

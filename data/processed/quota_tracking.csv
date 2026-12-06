@@ -1,0 +1,161 @@
+district,state,quota_dimension,quota_group,target,achieved,achievement_pct,quota_status
+Pune,Maharashtra,Gender,Male,150,155,103.3,Met
+Pune,Maharashtra,Gender,Female,150,128,85.3,Close
+Pune,Maharashtra,Age group,18-29,90,94,104.4,Met
+Pune,Maharashtra,Age group,30-44,90,121,134.4,Met
+Pune,Maharashtra,Age group,45-59,75,50,66.7,Behind
+Pune,Maharashtra,Age group,60+,45,20,44.4,Behind
+Pune,Maharashtra,Area,Urban,195,197,101.0,Met
+Pune,Maharashtra,Area,Rural,105,88,83.8,Close
+Nagpur,Maharashtra,Gender,Male,150,125,83.3,Close
+Nagpur,Maharashtra,Gender,Female,150,125,83.3,Close
+Nagpur,Maharashtra,Age group,18-29,90,95,105.6,Met
+Nagpur,Maharashtra,Age group,30-44,90,96,106.7,Met
+Nagpur,Maharashtra,Age group,45-59,75,38,50.7,Behind
+Nagpur,Maharashtra,Age group,60+,45,21,46.7,Behind
+Nagpur,Maharashtra,Area,Urban,165,133,80.6,Close
+Nagpur,Maharashtra,Area,Rural,135,117,86.7,Close
+Nashik,Maharashtra,Gender,Male,150,126,84.0,Close
+Nashik,Maharashtra,Gender,Female,150,156,104.0,Met
+Nashik,Maharashtra,Age group,18-29,90,96,106.7,Met
+Nashik,Maharashtra,Age group,30-44,90,124,137.8,Met
+Nashik,Maharashtra,Age group,45-59,75,44,58.7,Behind
+Nashik,Maharashtra,Age group,60+,45,20,44.4,Behind
+Nashik,Maharashtra,Area,Urban,135,135,100.0,Met
+Nashik,Maharashtra,Area,Rural,165,149,90.3,Close
+Thane,Maharashtra,Gender,Male,150,39,26.0,Behind
+Thane,Maharashtra,Gender,Female,150,47,31.3,Behind
+Thane,Maharashtra,Age group,18-29,90,33,36.7,Behind
+Thane,Maharashtra,Age group,30-44,90,32,35.6,Behind
+Thane,Maharashtra,Age group,45-59,75,17,22.7,Behind
+Thane,Maharashtra,Age group,60+,45,4,8.9,Behind
+Thane,Maharashtra,Area,Urban,210,58,27.6,Behind
+Thane,Maharashtra,Area,Rural,90,28,31.1,Behind
+Lucknow,Uttar Pradesh,Gender,Male,150,132,88.0,Close
+Lucknow,Uttar Pradesh,Gender,Female,150,141,94.0,Close
+Lucknow,Uttar Pradesh,Age group,18-29,90,95,105.6,Met
+Lucknow,Uttar Pradesh,Age group,30-44,90,118,131.1,Met
+Lucknow,Uttar Pradesh,Age group,45-59,75,45,60.0,Behind
+Lucknow,Uttar Pradesh,Age group,60+,45,17,37.8,Behind
+Lucknow,Uttar Pradesh,Area,Urban,180,158,87.8,Close
+Lucknow,Uttar Pradesh,Area,Rural,120,117,97.5,Met
+Varanasi,Uttar Pradesh,Gender,Male,150,134,89.3,Close
+Varanasi,Uttar Pradesh,Gender,Female,150,135,90.0,Close
+Varanasi,Uttar Pradesh,Age group,18-29,90,99,110.0,Met
+Varanasi,Uttar Pradesh,Age group,30-44,90,98,108.9,Met
+Varanasi,Uttar Pradesh,Age group,45-59,75,48,64.0,Behind
+Varanasi,Uttar Pradesh,Age group,60+,45,27,60.0,Behind
+Varanasi,Uttar Pradesh,Area,Urban,135,122,90.4,Close
+Varanasi,Uttar Pradesh,Area,Rural,165,150,90.9,Close
+Agra,Uttar Pradesh,Gender,Male,150,146,97.3,Met
+Agra,Uttar Pradesh,Gender,Female,150,121,80.7,Close
+Agra,Uttar Pradesh,Age group,18-29,90,90,100.0,Met
+Agra,Uttar Pradesh,Age group,30-44,90,106,117.8,Met
+Agra,Uttar Pradesh,Age group,45-59,75,43,57.3,Behind
+Agra,Uttar Pradesh,Age group,60+,45,28,62.2,Behind
+Agra,Uttar Pradesh,Area,Urban,135,109,80.7,Close
+Agra,Uttar Pradesh,Area,Rural,165,158,95.8,Met
+Kanpur Nagar,Uttar Pradesh,Gender,Male,150,140,93.3,Close
+Kanpur Nagar,Uttar Pradesh,Gender,Female,150,135,90.0,Close
+Kanpur Nagar,Uttar Pradesh,Age group,18-29,90,79,87.8,Close
+Kanpur Nagar,Uttar Pradesh,Age group,30-44,90,118,131.1,Met
+Kanpur Nagar,Uttar Pradesh,Age group,45-59,75,62,82.7,Close
+Kanpur Nagar,Uttar Pradesh,Age group,60+,45,17,37.8,Behind
+Kanpur Nagar,Uttar Pradesh,Area,Urban,180,167,92.8,Close
+Kanpur Nagar,Uttar Pradesh,Area,Rural,120,109,90.8,Close
+Patna,Bihar,Gender,Male,150,104,69.3,Behind
+Patna,Bihar,Gender,Female,150,112,74.7,Close
+Patna,Bihar,Age group,18-29,90,68,75.6,Close
+Patna,Bihar,Age group,30-44,90,90,100.0,Met
+Patna,Bihar,Age group,45-59,75,36,48.0,Behind
+Patna,Bihar,Age group,60+,45,22,48.9,Behind
+Patna,Bihar,Area,Urban,150,110,73.3,Close
+Patna,Bihar,Area,Rural,150,106,70.7,Close
+Gaya,Bihar,Gender,Male,150,78,52.0,Behind
+Gaya,Bihar,Gender,Female,150,78,52.0,Behind
+Gaya,Bihar,Age group,18-29,90,45,50.0,Behind
+Gaya,Bihar,Age group,30-44,90,65,72.2,Close
+Gaya,Bihar,Age group,45-59,75,34,45.3,Behind
+Gaya,Bihar,Age group,60+,45,12,26.7,Behind
+Gaya,Bihar,Area,Urban,60,33,55.0,Behind
+Gaya,Bihar,Area,Rural,240,123,51.2,Behind
+Muzaffarpur,Bihar,Gender,Male,150,147,98.0,Met
+Muzaffarpur,Bihar,Gender,Female,150,144,96.0,Met
+Muzaffarpur,Bihar,Age group,18-29,90,91,101.1,Met
+Muzaffarpur,Bihar,Age group,30-44,90,115,127.8,Met
+Muzaffarpur,Bihar,Age group,45-59,75,59,78.7,Close
+Muzaffarpur,Bihar,Age group,60+,45,26,57.8,Behind
+Muzaffarpur,Bihar,Area,Urban,60,62,103.3,Met
+Muzaffarpur,Bihar,Area,Rural,240,229,95.4,Met
+Bhagalpur,Bihar,Gender,Male,150,111,74.0,Close
+Bhagalpur,Bihar,Gender,Female,150,113,75.3,Close
+Bhagalpur,Bihar,Age group,18-29,90,91,101.1,Met
+Bhagalpur,Bihar,Age group,30-44,90,88,97.8,Met
+Bhagalpur,Bihar,Age group,45-59,75,27,36.0,Behind
+Bhagalpur,Bihar,Age group,60+,45,18,40.0,Behind
+Bhagalpur,Bihar,Area,Urban,75,52,69.3,Behind
+Bhagalpur,Bihar,Area,Rural,225,172,76.4,Close
+Jaipur,Rajasthan,Gender,Male,150,150,100.0,Met
+Jaipur,Rajasthan,Gender,Female,150,139,92.7,Close
+Jaipur,Rajasthan,Age group,18-29,90,92,102.2,Met
+Jaipur,Rajasthan,Age group,30-44,90,129,143.3,Met
+Jaipur,Rajasthan,Age group,45-59,75,47,62.7,Behind
+Jaipur,Rajasthan,Age group,60+,45,23,51.1,Behind
+Jaipur,Rajasthan,Area,Urban,165,170,103.0,Met
+Jaipur,Rajasthan,Area,Rural,135,121,89.6,Close
+Jodhpur,Rajasthan,Gender,Male,150,80,53.3,Behind
+Jodhpur,Rajasthan,Gender,Female,150,106,70.7,Close
+Jodhpur,Rajasthan,Age group,18-29,90,47,52.2,Behind
+Jodhpur,Rajasthan,Age group,30-44,90,94,104.4,Met
+Jodhpur,Rajasthan,Age group,45-59,75,30,40.0,Behind
+Jodhpur,Rajasthan,Age group,60+,45,17,37.8,Behind
+Jodhpur,Rajasthan,Area,Urban,120,70,58.3,Behind
+Jodhpur,Rajasthan,Area,Rural,180,118,65.6,Behind
+Udaipur,Rajasthan,Gender,Male,150,103,68.7,Behind
+Udaipur,Rajasthan,Gender,Female,150,118,78.7,Close
+Udaipur,Rajasthan,Age group,18-29,90,88,97.8,Met
+Udaipur,Rajasthan,Age group,30-44,90,83,92.2,Close
+Udaipur,Rajasthan,Age group,45-59,75,30,40.0,Behind
+Udaipur,Rajasthan,Age group,60+,45,21,46.7,Behind
+Udaipur,Rajasthan,Area,Urban,90,79,87.8,Close
+Udaipur,Rajasthan,Area,Rural,210,143,68.1,Behind
+Kota,Rajasthan,Gender,Male,150,134,89.3,Close
+Kota,Rajasthan,Gender,Female,150,162,108.0,Met
+Kota,Rajasthan,Age group,18-29,90,98,108.9,Met
+Kota,Rajasthan,Age group,30-44,90,127,141.1,Met
+Kota,Rajasthan,Age group,45-59,75,40,53.3,Behind
+Kota,Rajasthan,Age group,60+,45,31,68.9,Behind
+Kota,Rajasthan,Area,Urban,135,142,105.2,Met
+Kota,Rajasthan,Area,Rural,165,154,93.3,Close
+Kolkata,West Bengal,Gender,Male,150,110,73.3,Close
+Kolkata,West Bengal,Gender,Female,150,113,75.3,Close
+Kolkata,West Bengal,Age group,18-29,90,71,78.9,Close
+Kolkata,West Bengal,Age group,30-44,90,93,103.3,Met
+Kolkata,West Bengal,Age group,45-59,75,41,54.7,Behind
+Kolkata,West Bengal,Age group,60+,45,18,40.0,Behind
+Kolkata,West Bengal,Area,Urban,285,210,73.7,Close
+Kolkata,West Bengal,Area,Rural,15,13,86.7,Close
+Bardhaman,West Bengal,Gender,Male,150,132,88.0,Close
+Bardhaman,West Bengal,Gender,Female,150,106,70.7,Close
+Bardhaman,West Bengal,Age group,18-29,90,70,77.8,Close
+Bardhaman,West Bengal,Age group,30-44,90,107,118.9,Met
+Bardhaman,West Bengal,Age group,45-59,75,48,64.0,Behind
+Bardhaman,West Bengal,Age group,60+,45,14,31.1,Behind
+Bardhaman,West Bengal,Area,Urban,105,85,81.0,Close
+Bardhaman,West Bengal,Area,Rural,195,154,79.0,Close
+Darjeeling,West Bengal,Gender,Male,150,51,34.0,Behind
+Darjeeling,West Bengal,Gender,Female,150,66,44.0,Behind
+Darjeeling,West Bengal,Age group,18-29,90,43,47.8,Behind
+Darjeeling,West Bengal,Age group,30-44,90,48,53.3,Behind
+Darjeeling,West Bengal,Age group,45-59,75,17,22.7,Behind
+Darjeeling,West Bengal,Age group,60+,45,9,20.0,Behind
+Darjeeling,West Bengal,Area,Urban,105,39,37.1,Behind
+Darjeeling,West Bengal,Area,Rural,195,78,40.0,Behind
+Murshidabad,West Bengal,Gender,Male,150,69,46.0,Behind
+Murshidabad,West Bengal,Gender,Female,150,72,48.0,Behind
+Murshidabad,West Bengal,Age group,18-29,90,51,56.7,Behind
+Murshidabad,West Bengal,Age group,30-44,90,51,56.7,Behind
+Murshidabad,West Bengal,Age group,45-59,75,25,33.3,Behind
+Murshidabad,West Bengal,Age group,60+,45,14,31.1,Behind
+Murshidabad,West Bengal,Area,Urban,60,25,41.7,Behind
+Murshidabad,West Bengal,Area,Rural,240,116,48.3,Behind

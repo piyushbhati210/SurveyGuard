@@ -1,0 +1,24 @@
+column,dtype,missing,missing_pct,unique_values,example
+response_id,object,0,0.0,5805,SG-UP-02212
+interviewer_id,object,0,0.0,40,INT14
+state,object,0,0.0,5,Uttar Pradesh
+district,object,51,0.86,91,  Agra 
+area_type,object,0,0.0,6,Urban
+interview_start,object,0,0.0,4905,2026-11-02 09:01
+duration_min,object,0,0.0,360,19.6
+gps_lat,object,0,0.0,5752,27.28955
+gps_lon,object,0,0.0,5747,78.01723
+respondent_age,object,143,2.41,74,28
+gender,object,76,1.28,13,Male
+education,object,53,0.89,6,Post Graduate
+occupation,object,0,0.0,8,Salaried
+monthly_income_band,object,0,0.0,5,10k-25k
+interview_language,object,0,0.0,4,Hindi
+respondent_phone,object,0,0.0,5693,7499482715
+consent,object,0,0.0,8,Yes
+nps_recommend_0_10,object,0,0.0,11,1
+q1_household_finances,object,0,0.0,11,1
+q2_essential_services,object,0,0.0,11,2
+q3_healthcare_access,object,0,0.0,11,2
+q4_employment_outlook,object,0,0.0,11,2
+q5_overall_satisfaction,object,64,1.08,11,1

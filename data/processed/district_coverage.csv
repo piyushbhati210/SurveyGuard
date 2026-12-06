@@ -1,0 +1,21 @@
+district,state,latitude,longitude,urban_share_target,completes_target,submitted,valid,needs_review,rejected,avg_dq_score,urban_share_achieved,usable,coverage_pct,remaining_to_target,coverage_status
+Thane,Maharashtra,19.22,72.98,0.7,300,344,86,225,33,72.2,0.689,311,28.7,214,Critical - low coverage
+Darjeeling,West Bengal,27.04,88.26,0.35,300,138,117,8,13,95.4,0.326,125,39.0,183,Critical - low coverage
+Murshidabad,West Bengal,24.18,88.27,0.2,300,167,141,12,14,95.2,0.204,153,47.0,159,Critical - low coverage
+Gaya,Bihar,24.79,85.0,0.2,300,183,156,18,9,96.6,0.208,174,52.0,144,Critical - low coverage
+Jodhpur,Rajasthan,26.24,73.02,0.4,300,223,188,17,18,95.5,0.381,205,62.7,112,Behind target
+Patna,Bihar,25.59,85.14,0.5,300,354,216,113,25,90.5,0.52,329,72.0,84,Behind target
+Udaipur,Rajasthan,24.58,73.71,0.3,300,308,222,40,46,90.8,0.338,262,74.0,78,Behind target
+Kolkata,West Bengal,22.57,88.36,0.95,300,287,223,45,19,94.5,0.941,268,74.3,77,Behind target
+Bhagalpur,Bihar,25.24,86.98,0.25,300,263,224,13,26,95.0,0.247,237,74.7,76,Behind target
+Bardhaman,West Bengal,23.23,87.86,0.35,300,291,239,29,23,95.1,0.351,268,79.7,61,Behind target
+Nagpur,Maharashtra,21.15,79.09,0.55,300,309,250,33,26,94.9,0.54,283,83.3,50,Behind target
+Agra,Uttar Pradesh,27.18,78.01,0.45,300,312,267,19,26,95.6,0.417,286,89.0,33,On track
+Varanasi,Uttar Pradesh,25.32,82.97,0.45,300,329,272,26,31,94.8,0.447,298,90.7,28,On track
+Lucknow,Uttar Pradesh,26.85,80.95,0.6,300,325,275,27,23,95.8,0.588,302,91.7,25,On track
+Kanpur Nagar,Uttar Pradesh,26.45,80.33,0.6,300,327,276,23,28,95.4,0.596,299,92.0,24,On track
+Nashik,Maharashtra,20.0,73.79,0.45,300,335,284,26,25,95.5,0.472,310,94.7,16,On track
+Pune,Maharashtra,18.52,73.86,0.65,300,337,285,33,19,96.1,0.677,318,95.0,15,On track
+Muzaffarpur,Bihar,26.12,85.39,0.2,300,345,291,29,25,95.8,0.212,320,97.0,9,On track
+Jaipur,Rajasthan,26.91,75.79,0.55,300,338,291,19,28,95.6,0.586,310,97.0,9,On track
+Kota,Rajasthan,25.21,75.86,0.45,300,355,296,28,31,95.0,0.479,324,98.7,4,On track

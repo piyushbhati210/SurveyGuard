@@ -1,0 +1,34 @@
+{
+  "total_records": 5937,
+  "valid": 4599,
+  "needs_review": 798,
+  "rejected": 540,
+  "valid_pct": 77.5,
+  "avg_dq_score": 93.1,
+  "dimension_pass_pct": {
+    "Completeness": 93.65,
+    "Consistency": 97.0,
+    "Integrity": 91.39,
+    "Timeliness": 99.73,
+    "Uniqueness": 97.78,
+    "Validity": 95.69
+  },
+  "rule_hits": {
+    "R01": 115,
+    "R02": 270,
+    "R03": 101,
+    "R04": 37,
+    "R05": 120,
+    "R06": 103,
+    "R07": 29,
+    "R08": 162,
+    "R09": 16,
+    "R10": 16,
+    "R11": 168,
+    "R12": 23,
+    "R13": 270,
+    "R14": 68,
+    "R15": 53,
+    "R16": 242
+  }
+}
